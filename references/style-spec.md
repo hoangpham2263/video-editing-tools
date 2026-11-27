@@ -1,4 +1,4 @@
-# Style spec – review sản phẩm kiểu @thokunrw
+# Style spec – khung Review (đo từ video mẫu gốc)
 
 Phân tích từ 2 video mẫu (Dove 23.8s, Hyamin 30.8s).
 

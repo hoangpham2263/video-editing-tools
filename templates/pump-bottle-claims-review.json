@@ -1,0 +1,89 @@
+{
+  "slug": "pump-bottle-claims-review",
+  "name": "Pump Bottle Claims Review",
+  "studioId": "954b1a7e-7e4c-40ac-aaf9-3429c2dc2be7",
+  "useFor": "Chai có vòi bơm: sữa tắm, dầu gội, sữa rửa mặt, gel.",
+  "parts": [
+    {
+      "id": "bia",
+      "title": "Bìa (Hook with title)",
+      "shots": [
+        1,
+        1
+      ],
+      "pick": "tay đưa chai lên khung và giữ",
+      "caption": "không, chỉ tiêu đề"
+    },
+    {
+      "id": "xoay",
+      "title": "Mặt trước, mặt sau (Front and back turn)",
+      "shots": [
+        1,
+        2
+      ],
+      "pick": "xoay chậm ra nhãn sau",
+      "caption": "thành phần/điểm trên nhãn"
+    },
+    {
+      "id": "voi",
+      "title": "Vòi bơm (Pump detail)",
+      "shots": [
+        0,
+        1
+      ],
+      "pick": "ngón tay nâng, xoay vòi",
+      "caption": "vòi bơm"
+    },
+    {
+      "id": "loi_ich",
+      "title": "Điểm bán chính (Main claim)",
+      "shots": [
+        1,
+        1
+      ],
+      "pick": "giữ chai đứng yên",
+      "caption": "lợi ích chính"
+    },
+    {
+      "id": "bom",
+      "title": "Bơm ra tay (Pump onto palm)",
+      "shots": [
+        1,
+        1
+      ],
+      "pick": "bấm vòi, sản phẩm rơi xuống lòng bàn tay",
+      "caption": "lượng/độ đặc"
+    },
+    {
+      "id": "ket_cau",
+      "title": "Kết cấu (Texture close-up)",
+      "shots": [
+        1,
+        2
+      ],
+      "pick": "đầu ngón tay chạm, tán gel",
+      "caption": "kết cấu, mùi"
+    },
+    {
+      "id": "loi_ich_2",
+      "title": "Điểm bán thứ hai (Second benefit)",
+      "shots": [
+        0,
+        1
+      ],
+      "pick": "giữ đứng yên",
+      "caption": "lợi ích thứ hai"
+    },
+    {
+      "id": "ket",
+      "title": "Kết (Closing still with offer)",
+      "shots": [
+        1,
+        1
+      ],
+      "pick": "chai đứng yên",
+      "caption": "câu deal"
+    }
+  ],
+  "rules": []
+}

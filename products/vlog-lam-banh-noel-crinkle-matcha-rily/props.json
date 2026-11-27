@@ -1,0 +1,142 @@
+{
+  "template": "women-kit-unboxing-explainer",
+  "title": [
+    "Làm bánh Noel Crinkle",
+    "Nhà BEEKITCHEN"
+  ],
+  "shots": [
+    {
+      "file": "clips/set-lam-banh-crinkle-5-vi-qu9z/ket_on_dinh.mp4",
+      "duration": 3.2,
+      "part": "bia"
+    },
+    {
+      "file": "clips/vlog-lam-banh-noel-crinkle-matcha-rily/02_mo_hop.mp4",
+      "duration": 3,
+      "caption": "Mở hộp ra là có sẵn đủ nguyên liệu",
+      "part": "mo_hop"
+    },
+    {
+      "file": "clips/vlog-lam-banh-noel-crinkle-matcha-rily/03_huong_dan.mp4",
+      "duration": 3,
+      "caption": "Có kèm tờ hướng dẫn làm bánh từng bước",
+      "part": "mo_hop"
+    },
+    {
+      "file": "clips/vlog-lam-banh-noel-crinkle-matcha-rily/04_cac_goi.mp4",
+      "duration": 3,
+      "caption": "Nguyên liệu chia riêng từng túi, khỏi cân đo",
+      "part": "mo_hop"
+    },
+    {
+      "file": "clips/vlog-lam-banh-noel-crinkle-matcha-rily/05_goi_matcha.mp4",
+      "duration": 3,
+      "caption": "Trong đó có gói bột matcha tạo màu xanh",
+      "part": "mo_hop"
+    },
+    {
+      "file": "clips/vlog-lam-banh-noel-crinkle-matcha-rily/06_dap_trung.mp4",
+      "duration": 3,
+      "caption": "Bắt đầu bằng việc đập một quả trứng vào tô",
+      "part": "demo"
+    },
+    {
+      "file": "clips/vlog-lam-banh-noel-crinkle-matcha-rily/07_cho_duong.mp4",
+      "duration": 3,
+      "caption": "Cho gói đường vào tô trứng",
+      "part": "demo"
+    },
+    {
+      "file": "clips/vlog-lam-banh-noel-crinkle-matcha-rily/08_goi_con_lai.mp4",
+      "duration": 3,
+      "caption": "Đổ tiếp gói nguyên liệu còn lại vào",
+      "part": "demo"
+    },
+    {
+      "file": "clips/vlog-lam-banh-noel-crinkle-matcha-rily/10_danh_min.mp4",
+      "duration": 3,
+      "caption": "Đánh đều tay tới khi hỗn hợp mịn, vàng đều",
+      "part": "demo"
+    },
+    {
+      "file": "clips/vlog-lam-banh-noel-crinkle-matcha-rily/11_ray_bot.mp4",
+      "duration": 3,
+      "caption": "Rây bột matcha vào cho mịn, màu xanh đẹp xỉu",
+      "part": "demo"
+    },
+    {
+      "file": "clips/vlog-lam-banh-noel-crinkle-matcha-rily/12_tron.mp4",
+      "duration": 3,
+      "caption": "Dùng spatula trộn cho bột hòa vào nhau",
+      "part": "demo"
+    },
+    {
+      "file": "clips/vlog-lam-banh-noel-crinkle-matcha-rily/13_nhao.mp4",
+      "duration": 3,
+      "caption": "Đeo găng vào nhào cho đỡ dính tay",
+      "part": "demo"
+    },
+    {
+      "file": "clips/vlog-lam-banh-noel-crinkle-matcha-rily/14_nhao_khoi.mp4",
+      "duration": 3,
+      "caption": "Nhào tới khi bột thành khối xanh matcha",
+      "part": "demo"
+    },
+    {
+      "file": "clips/vlog-lam-banh-noel-crinkle-matcha-rily/15_boc_mang.mp4",
+      "duration": 3,
+      "caption": "Bọc màng thực phẩm lên miệng tô",
+      "part": "demo"
+    },
+    {
+      "file": "clips/vlog-lam-banh-noel-crinkle-matcha-rily/16_ket.mp4",
+      "duration": 3,
+      "caption": "Để bột nghỉ một lát cho dễ vo",
+      "part": "demo"
+    },
+    {
+      "file": "clips/set-lam-banh-crinkle-5-vi-qu9z/02_vo_vien.mp4",
+      "duration": 3,
+      "caption": "Vo bột thành từng viên tròn nhỏ",
+      "part": "demo"
+    },
+    {
+      "file": "clips/set-lam-banh-crinkle-5-vi-qu9z/03_rac_duong.mp4",
+      "duration": 3,
+      "caption": "Rây đường bột phủ đều lên mặt bánh",
+      "part": "demo"
+    },
+    {
+      "file": "clips/set-lam-banh-crinkle-5-vi-qu9z/04_cho_noi.mp4",
+      "duration": 3,
+      "caption": "Cho khay vào nồi chiên không dầu là xong",
+      "part": "demo"
+    },
+    {
+      "file": "clips/set-lam-banh-crinkle-5-vi-qu9z/05_ra_lo.mp4",
+      "duration": 3,
+      "caption": "Bánh ra lò nứt vân trắng xanh rất đẹp",
+      "part": "thu"
+    },
+    {
+      "file": "clips/set-lam-banh-crinkle-5-vi-qu9z/07_be.mp4",
+      "duration": 3,
+      "caption": "Bẻ ra bên trong mềm, xanh màu matcha",
+      "part": "thu"
+    },
+    {
+      "file": "clips/set-lam-banh-crinkle-5-vi-qu9z/dia_on_dinh.mp4",
+      "duration": 2.4,
+      "caption": "Một set làm được tầm 10 đến 12 cái",
+      "part": "thu"
+    },
+    {
+      "file": "clips/set-lam-banh-crinkle-5-vi-qu9z/ket_on_dinh.mp4",
+      "duration": 3,
+      "caption": "Đang có deal, mấy bà hốt lẹ nha",
+      "part": "ket"
+    }
+  ],
+  "music": null,
+  "sfx": true
+}

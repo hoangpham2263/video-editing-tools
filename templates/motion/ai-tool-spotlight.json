@@ -1,0 +1,27 @@
+{
+  "slug": "ai-tool-spotlight",
+  "name": "AI Tool Spotlight",
+  "mode": "motion",
+  "composition": "Motion",
+  "useFor": "Giới thiệu 1 tool / repo AI hoặc open-source cho kênh cá nhân (TikTok, Reels, Shorts): không cần quay, giọng đọc AI tiếng Việt, phụ đề theo từng từ, thẻ hiệu ứng. Đầu vào: 1 ý tưởng ở Personal Socials (link repo hoặc trang tool).",
+  "voice": { "name": "vi-VN-NamMinhNeural", "rate": "+8%" },
+  "accent": "#38D9F5",
+  "seconds": [28, 55],
+  "scenes": [5, 8],
+  "parts": [
+    { "kind": "hook", "count": [1, 1], "pick": "nỗi đau / cái lợi trong ≤ 4 giây: tốn tiền, tốn thời gian, làm sai. Có con số thì dùng big + strike." },
+    { "kind": "repo", "count": [0, 1], "pick": "tên tool + chủ sở hữu + số sao thật (build tự lấy lại số sao từ GitHub hôm dựng). Tối đa 3 chip: giấy phép, ngôn ngữ, ai làm." },
+    { "kind": "grid|list|terminal|compare", "count": [2, 5], "pick": "thân bài: làm được gì (grid/list), cách dùng thật (terminal, lệnh đúng như README), trước/sau (compare). Mỗi cảnh 1 ý." },
+    { "kind": "cta", "count": [1, 1], "pick": "lệnh/link để thử ngay + 1 lời kêu gọi bình luận 1 từ khoá." }
+  ],
+  "rules": [
+    "1 video = 1 tool. Mọi thông tin (tính năng, lệnh cài, giấy phép, số sao) lấy từ README / trang chính thức hôm dựng; không bịa con số, không hứa tốc độ hay % không có nguồn.",
+    "spoken: câu nói tự nhiên kiểu 'mình / bạn', số và ký hiệu viết bằng chữ ('hai trăm nghìn sao', 'đô la'); display được dùng ký hiệu ('200K★', '$20').",
+    "Số nói trong spoken phải khớp số trên thẻ (làm tròn được: 198.574 → 'gần hai trăm nghìn').",
+    "Mỗi cảnh spoken ≤ 32 từ (≈ 3–8 giây). Hook ≤ 14 từ.",
+    "Không dùng logo của hãng khác; thẻ repo dùng chữ cái đầu của chủ sở hữu.",
+    "Lệnh trong terminal và cta copy đúng từ README, chạy được.",
+    "Phụ đề nhấn (accent) tối đa 3 từ mỗi cảnh: tên tool, con số, lợi ích chính.",
+    "Kết bằng cta: 1 từ khoá bình luận ngắn, không xin follow chung chung."
+  ]
+}

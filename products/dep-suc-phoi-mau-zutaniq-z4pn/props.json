@@ -1,4 +1,5 @@
 {
+  "template": "women-kit-unboxing-explainer",
   "title": [
     "Dép sục phối màu",
     "Nhà ZUTANIQ"
@@ -6,47 +7,56 @@
   "shots": [
     {
       "file": "clips/dep-suc-phoi-mau-zutaniq-z4pn/01_bia.mp4",
-      "duration": 3.4
+      "duration": 3.4,
+      "part": "bia"
     },
     {
       "file": "clips/dep-suc-phoi-mau-zutaniq-z4pn/02_mo_tui.mp4",
       "duration": 2.8,
-      "caption": "Hàng về được gói trong túi kỹ càng"
+      "caption": "Hàng về được gói trong túi kỹ càng",
+      "part": "mo_hop"
     },
     {
       "file": "clips/dep-suc-phoi-mau-zutaniq-z4pn/03_cam_dep.mp4",
       "duration": 2.55,
-      "caption": "Dép màu xanh pastel, quai phối hồng"
+      "caption": "Dép màu xanh pastel, quai phối hồng",
+      "part": "demo"
     },
     {
       "file": "clips/dep-suc-phoi-mau-zutaniq-z4pn/04_quai_sao.mp4",
       "duration": 3.0,
-      "caption": "Quai có gắn ngôi sao nhỏ, cưng xỉu nha"
+      "caption": "Quai có gắn ngôi sao nhỏ, cưng xỉu nha",
+      "part": "demo"
     },
     {
       "file": "clips/dep-suc-phoi-mau-zutaniq-z4pn/05_charm.mp4",
       "duration": 3.2,
-      "caption": "Kèm thêm một bộ charm để trang trí"
+      "caption": "Kèm thêm một bộ charm để trang trí",
+      "part": "phu_kien"
     },
     {
       "file": "clips/dep-suc-phoi-mau-zutaniq-z4pn/06_gan_charm.mp4",
       "duration": 3.4,
-      "caption": "Charm gắn thẳng vô lỗ dép, rất dễ"
+      "caption": "Charm gắn thẳng vô lỗ dép, rất dễ",
+      "part": "cach_dung"
     },
     {
       "file": "clips/dep-suc-phoi-mau-zutaniq-z4pn/07_xong.mp4",
       "duration": 3.0,
-      "caption": "Gắn đủ charm là có thể lên đồ"
+      "caption": "Gắn đủ charm là có thể lên đồ",
+      "part": "cach_dung"
     },
     {
       "file": "clips/dep-suc-phoi-mau-zutaniq-z4pn/075_mang.mp4",
       "duration": 3.0,
-      "caption": "Mang thử lên chân nè, nhìn hợp ghê"
+      "caption": "Mang thử lên chân nè, nhìn hợp ghê",
+      "part": "thu"
     },
     {
       "file": "clips/dep-suc-phoi-mau-zutaniq-z4pn/08_ket.mp4",
       "duration": 3.5,
-      "caption": "Đang có deal, mấy bà hốt lẹ nha"
+      "caption": "Đang có deal, mấy bà hốt lẹ nha",
+      "part": "ket"
     }
   ],
   "music": null,

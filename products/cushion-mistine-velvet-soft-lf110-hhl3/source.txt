@@ -1,0 +1,33 @@
+# BƯỚC 1 – KIỂM KÊ: mọi file trong work/<mã>/source 1 dòng, xem HẾT trước khi chọn.
+# file  phần  chọn|dự phòng|bỏ  mốc hành động (giây) + lý do
+IMG_4512.MOV  hop        chọn       0–1.7 khung trống (bỏ); 1.75–2.85 tay đưa hộp vào, mặt trước LF110; 2.9–6.5 cầm đứng (bỏ)
+IMG_4513.MOV  hop        chọn       2.8–3.7 mặt sau 12g+12g; 3.75 nắp bật → 4.7 mở hẳn
+IMG_4514.MOV  trong_hop  dự phòng   2.85–3.9 rút refill (trùng 4515 8.7–10.9, 4515 rõ hơn và cùng take)
+IMG_4515.MOV  trong_hop  chọn       0–1.8 đứng yên (bỏ); 1.9–3.8 nhấc cushion ra; 3.8–8.8 cầm + xoay hộp (lược blur); 8.9–10.9 lõi refill đen đã ló, rút ra + cầm trước máy
+IMG_4516.MOV  san_pham   chọn       flat lay hộp + vỏ + refill đứng yên, 0.5–2.5
+IMG_4517.MOV  vo         dự phòng   cầm vỏ xoay, không hành động (4518 có cùng vỏ + bóc màng)
+IMG_4518.MOV  vo         chọn       0–4.5 xoay vỏ (bỏ); 4.75–7.0 ngón tìm mép màng (bỏ); 7.0–8.6 bóc màng bọc nắp vỏ (1x); 8.8 màng rời hẳn
+IMG_4519.MOV  vo         chọn       1.4–1.9 vỏ đóng đứng yên (bỏ); 1.9 tay chạm nắp → 2.5–3.5 nắp bật, gương + bông → 3.9
+IMG_4520.MOV  dung_cu    chọn       0.4–1.8 ngón đặt trên bông (bỏ); 1.9–3.2 nắm và nhấc bông lên; 3.2–4.3 bông treo yên (bỏ); 4.5–11.7 xoay, xoa nắp trong (lược blur); 11.8–13.3 nhấc nắp trong ra (part loi)
+IMG_4521.MOV  loi        chọn       0–7.0 ngón tìm mép màng, tay che lõi (bỏ); 7.1–9.5 bóc mép → lột hết màng, lộ lõi be (1x); 9.5+ đứng yên
+IMG_4522.MOV  lay        chọn       1.0–2.3 bông vào, ấn lấy phấn; 2.3–5.2 ngón đè gần yên (lược blur); 5.3–5.5 nhấc bông → 6.75–9.0 mặt bông đầy phấn giữa khung (ra ở 7.6)
+IMG_4523.MOV  thoa       chọn       0.4–0.6 khung chỉnh (bỏ); 0.6–2.8 mặt mộc, 1.15 ngón chỉ má, 2.0–2.6 nhìn xuống → TRƯỚC (cặp dàn sẵn); 2.9 bông vào; 3.5–9.5 má → dưới mắt (1.5x); 36–48 trán (trùng 4525, dự phòng); 57.6–59.7 cánh mũi (dự phòng); 61.2–66.5 môi trên → khoé miệng, cằm ít (1.75x, dùng); 69.0–70.2 cùng góc TRƯỚC, chưa có ngón; 70.4–73.5 cùng góc + cùng bên má với TRƯỚC, ngón chỉ cằm, da đã dặm xong → SAU (cặp dàn sẵn, người dùng chỉ ra ~1:17); 73.53 mi bắt đầu khép (nháy); 74.5–78.4 xoay thẳng mặt, ngón chỉ cằm (dự phòng kết quả); 81.5–83.4 má BÊN KIA (không ghép với TRƯỚC); 84.8–87.3 dự phòng
+IMG_4524.MOV  thoa       chọn       0.3–2.3 má CHƯA dặm, ngón chỉ (dự phòng TRƯỚC – khác take với SAU dàn sẵn 4523); 2.75 bông vào; 5.3–6.85 bông vừa rời: 1 mảng nhỏ vừa dặm (chỉ là cảnh thoa, KHÔNG phải SAU – người dùng 2026-11-22); 6.9 chớp mắt, 6.95 bông vào lại (bỏ); 15.5–19.5 má/dưới mắt (trùng 4523, bỏ); 22.0–23.8 sống mũi (dùng); 41–43 cằm (dự phòng)
+IMG_4525.MOV  thoa       chọn       0.75–2.65 má đã dặm xong, ngón chỉ (dự phòng SAU – cặp dàn sẵn 4523 tốt hơn); 2.7 nháy mắt; 4.0–6.2 trán/thái dương (dùng); 9.5–15.5 lại trán (bỏ); 16.6–19.4 mặt nhìn thẳng nửa chưa/nửa rồi – bên đã chỉ dặm 1 phần, còn bóng, người xem không thấy khác (người dùng: bỏ); 37.5–43 mũi → hàm (dự phòng); 53–57 cầm hộp cạnh mặt (dự phòng kết)
+IMG_4526.MOV  ket        dự phòng   cầm cushion cạnh mặt, nói; 4537 đẹp hơn
+IMG_4527.MOV  ket        bỏ         bản trùng 4526
+IMG_4528.MOV  hook       dự phòng   0.0–0.5 nhìn máy, từ 0.5 quay mặt đi (bìa xấu, QA)
+IMG_4529.MOV  hook       chọn       0.0–1.5 nghiêng đầu nhìn máy, nháy mắt 0.75; 1.6 ngón vào → 2.1 chạm má, giữ tới hết file (~5 s) → ra 3.1 (giữ ≥ 0.6 s sau khi chạm); bìa frame 33
+IMG_4530.MOV  ket_qua    dự phòng   cùng kiểu 4531
+IMG_4531.MOV  ket_qua    chọn       1.4–3.6 ngón chạm má (dự phòng); 3.6–4.7 ngón chạm má khoe nền, 4.7–4.9 rút tay (kết quả) → 4.9–6.1 liền take, nhìn thẳng cười (kết)
+IMG_4532.MOV  ket_qua    dự phòng   cùng kiểu 4531
+IMG_4533.MOV  ket        dự phòng   cầm cushion, như 4537
+IMG_4534.HEIC so_sanh    bỏ         ảnh tĩnh mặt mộc, khác ánh sáng; 4523 có cặp dàn sẵn (0.6–2.8 ↔ 70.4–73.5)
+IMG_4535.MOV  ket_qua    dự phòng   ngón chạm má 9s, như 4531
+IMG_4536.MOV  ket        dự phòng   như 4537
+IMG_4537.MOV  ket        dự phòng   cầm cushion cạnh mặt – góc mặt chưa đẹp (người dùng góp ý), thay bằng 4531
+IMG_4538.MOV  ket        dự phòng   như 4537
+IMG_4539.MOV  ket        dự phòng   nháy mắt + cushion
+IMG_4540.MOV  ket        dự phòng   như 4537
+# TRƯỚC: IMG_4523.MOV 0.6–2.8 | SAU: IMG_4523.MOV 70.4–73.5 (cùng take, cùng góc, cùng bên má, cùng động tác ngón chỉ)
+# THIẾU: túi lõi refill đen – chỉ rút ra khỏi hộp và cầm khoe (4514, 4515), không có cảnh xé túi / lấy lõi ra (báo người dùng 2026-11-22, chờ quay bổ sung)

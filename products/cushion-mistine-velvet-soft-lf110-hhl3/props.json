@@ -1,0 +1,148 @@
+{
+  "template": "women-apply-and-reveal-review",
+  "title": [
+    "Cushion mỏng mịn",
+    "Nhà MISTINE"
+  ],
+  "shots": [
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/01_hook.mp4",
+      "duration": 3.1,
+      "part": "hook"
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/02_san_pham.mp4",
+      "duration": 2.2,
+      "part": "san_pham",
+      "caption": "Cushion MISTINE Velvet-Soft LF110",
+      "transition": "blur"
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/03_hop_truoc.mp4",
+      "duration": 1.1,
+      "part": "hop",
+      "caption": "Hộp 12g + 12g, mở ra nè",
+      "captionShots": 2
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/04_mo_hop.mp4",
+      "duration": 1.9,
+      "part": "hop"
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/05_lay_ra.mp4",
+      "duration": 1.9,
+      "part": "trong_hop",
+      "caption": "Cushion chính kèm lõi refill",
+      "captionShots": 2
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/06_refill.mp4",
+      "duration": 2.0,
+      "part": "trong_hop",
+      "transition": "blur"
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/07_boc_mang.mp4",
+      "duration": 1.7,
+      "part": "vo",
+      "caption": "Bóc màng bọc, vỏ vân sọc có gương to",
+      "captionShots": 2
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/08_vo_mo_nap.mp4",
+      "duration": 2.0,
+      "part": "vo"
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/09_bong.mp4",
+      "duration": 1.3,
+      "part": "dung_cu",
+      "caption": "Bông mút có quai, nắp trong giữ ẩm",
+      "captionShots": 2
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/10_nap_trong.mp4",
+      "duration": 1.5,
+      "part": "loi",
+      "transition": "blur"
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/11_lot_mang.mp4",
+      "duration": 2.4,
+      "part": "loi",
+      "caption": "Lột màng, lõi màu be tự nhiên"
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/12_an_phan.mp4",
+      "duration": 1.3,
+      "part": "lay",
+      "caption": "Ấn nhẹ là bông đầy phấn",
+      "captionShots": 2
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/13_bong_phan.mp4",
+      "duration": 2.3,
+      "part": "lay",
+      "transition": "blur"
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/14_thoa_ma_mat.mp4",
+      "duration": 3.6,
+      "rate": 1.5,
+      "part": "thoa",
+      "caption": "Dặm má rồi tới dưới mắt, vỗ nhẹ cho đều",
+      "transition": "soft"
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/15_thoa_mui.mp4",
+      "duration": 1.8,
+      "part": "thoa",
+      "caption": "Sống mũi dặm đều màu"
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/16_thoa_cam.mp4",
+      "duration": 3.0,
+      "part": "thoa",
+      "rate": 1.75,
+      "caption": "Quanh miệng dặm mỏng nhẹ"
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/17_thoa_tran.mp4",
+      "duration": 2.2,
+      "part": "thoa",
+      "caption": "Trán và thái dương dặm nhẹ"
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/18_truoc.mp4",
+      "duration": 2.2,
+      "part": "so_sanh",
+      "label": "TRƯỚC"
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/19_sau.mp4",
+      "duration": 3.1,
+      "part": "so_sanh",
+      "label": "SAU",
+      "transition": "slider",
+      "sliderStop": 0.5,
+      "caption": "Dặm xong: đều màu, bớt đỏ"
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/20_ket_qua.mp4",
+      "duration": 1.3,
+      "part": "ket_qua",
+      "caption": "Nền mịn lì tự nhiên, hốt lẹ nha",
+      "captionShots": 2
+    },
+    {
+      "file": "clips/cushion-mistine-velvet-soft-lf110-hhl3/21_ket.mp4",
+      "duration": 1.2,
+      "part": "ket",
+      "transition": "cut"
+    }
+  ],
+  "music": null,
+  "sfx": true,
+  "coverFrame": 33
+}

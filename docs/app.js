@@ -375,7 +375,7 @@ async function openNew(type = 'product') {
     f.reset();
     f.dataset.type = type;
     $('#dlgNew h2').textContent = type === 'sample' ? 'Video mẫu mới' : 'Sản phẩm mới';
-    f.querySelector('[name=name]').placeholder = type === 'sample' ? 'Mẫu @thokunrw' : 'Dép sục phối màu ZUTANIQ';
+    f.querySelector('[name=name]').placeholder = type === 'sample' ? 'Mẫu review sản phẩm' : 'Dép sục phối màu ZUTANIQ';
   });
   if (f) onOk.New(f);
 }

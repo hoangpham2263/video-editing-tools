@@ -1,0 +1,151 @@
+{
+  "slug": "women-apply-and-reveal-review",
+  "name": "Women Apply and Reveal Review",
+  "studioId": "e78115eb-af94-4a98-ba5b-9b169de6454a",
+  "useFor": "Mỹ phẩm thoa lên mặt: cushion, kem nền, phấn, má hồng, son kem, kem lót. Source có hộp, mở hộp, thoa lên mặt và mặt sau khi trang điểm.",
+  "parts": [
+    {
+      "id": "hook",
+      "title": "Hook",
+      "shots": [
+        1,
+        1
+      ],
+      "pick": "kết quả trên mặt người nhìn máy; nếu có cử chỉ (ngón chỉ má) thì để chỉ xong + giữ ≥ 0.3 s rồi mới cắt; tiêu đề đọc trọn ≥ 0.5 s",
+      "caption": "(không phụ đề, có tiêu đề)",
+      "kind": "shot"
+    },
+    {
+      "id": "san_pham",
+      "title": "Sản phẩm",
+      "shots": [
+        1,
+        1
+      ],
+      "pick": "flat lay đủ món: hộp, vỏ, refill, đứng yên",
+      "caption": "tên dòng + mã màu + món kèm",
+      "kind": "shot"
+    },
+    {
+      "id": "hop",
+      "title": "Hộp",
+      "shots": [
+        1,
+        2
+      ],
+      "pick": "mặt trước hộp lúc đang đưa vào khung; mặt sau dung tích → nắp đang bật (cắt khi vừa mở hẳn)",
+      "caption": "thông tin trên hộp",
+      "kind": "shot"
+    },
+    {
+      "id": "trong_hop",
+      "title": "Mở hộp",
+      "shots": [
+        1,
+        3
+      ],
+      "pick": "mỗi món 1 cảnh lúc ĐANG nhấc ra (cushion, lõi refill); 2 món cùng take cách xa → blur lược thời gian",
+      "caption": "mở hộp, lấy ra",
+      "kind": "shot"
+    },
+    {
+      "id": "vo",
+      "title": "Vỏ + mở nắp",
+      "shots": [
+        1,
+        3
+      ],
+      "pick": "bóc màng bọc vỏ (nếu có) → tay chạm nắp, nắp bật ra gương + bông",
+      "caption": "vỏ, gương",
+      "kind": "shot"
+    },
+    {
+      "id": "dung_cu",
+      "title": "Dụng cụ",
+      "shots": [
+        1,
+        1
+      ],
+      "pick": "lúc nắm và nhấc bông lên, bỏ đoạn ngón đặt sẵn",
+      "caption": "bông mút",
+      "kind": "shot"
+    },
+    {
+      "id": "loi",
+      "title": "Lõi + màu",
+      "shots": [
+        1,
+        2
+      ],
+      "pick": "mở nắp trong (nếu có) → bóc mép và lột hết màng, lộ màu lõi; 1x",
+      "caption": "màu lõi thật",
+      "kind": "shot"
+    },
+    {
+      "id": "lay",
+      "title": "Lấy sản phẩm",
+      "shots": [
+        1,
+        2
+      ],
+      "pick": "bông ấn xuống lõi → (blur lược thời gian) → nhấc bông, ra khi mặt bông đầy phấn đứng giữa khung",
+      "caption": "cách lấy",
+      "kind": "shot"
+    },
+    {
+      "id": "thoa",
+      "title": "Thoa",
+      "shots": [
+        2,
+        6
+      ],
+      "pick": "mỗi vùng source có = 1 cảnh (má, dưới mắt, trán/thái dương, mũi, quanh miệng/cằm, môi), 1 take liền, vào lúc dụng cụ chạm da; take dài > 3 s tua 1.5–1.75x, vùng ngắn 1x; 2 cảnh cùng clip không đứng liền nhau",
+      "caption": "vùng đang thoa",
+      "kind": "shot"
+    },
+    {
+      "id": "so_sanh",
+      "title": "So sánh",
+      "shots": [
+        1,
+        2
+      ],
+      "pick": "người xem tự so: TRƯỚC = da hoàn toàn chưa dùng (đầu take thoa vùng đó, trước khi bông chạm) → SAU = vùng đó đã dùng XONG (cuối take/take kế cùng góc, ngón chỉ vào vùng đã xong) – mảng vừa dặm 1 lần không phải SAU; slider (sliderStop để cùng vùng da ở 2 nửa) + nhãn TRƯỚC/SAU; khung nửa chưa/nửa rồi chỉ khi bên đã dùng xong và thấy khác rõ (sideLabels); không có → chia đôi compare; mỗi bên đứng riêng ≥ 1 s; Tìm cặp dàn sẵn trước: đầu take thoa dài (mặt mộc + ngón chỉ) ↔ cuối cùng take (lặp lại đúng động tác trên da đã dùng xong, thường 10–25 s cuối) – xem hết đuôi take.",
+      "caption": "khác biệt thấy được",
+      "kind": "shot"
+    },
+    {
+      "id": "ket_qua",
+      "title": "Kết quả",
+      "shots": [
+        1,
+        1
+      ],
+      "pick": "ngón chạm má/xoay mặt khoe lớp nền, khác take với hook",
+      "caption": "kết quả thấy được",
+      "kind": "shot"
+    },
+    {
+      "id": "ket",
+      "title": "Kết",
+      "shots": [
+        1,
+        1
+      ],
+      "pick": "take có góc mặt đẹp nhất, cười nhìn máy (có thể nối liền take kết quả); cầm sản phẩm nếu góc mặt vẫn đẹp",
+      "caption": "Đang có deal, mấy bà hốt lẹ nha",
+      "kind": "shot"
+    }
+  ],
+  "rules": [
+    "Xem hết mọi file source trước, ghi source.txt: từng HÀNH ĐỘNG với mốc giây (chọn/dự phòng/bỏ + lý do). Chưa kiểm kê xong thì chưa chọn cảnh. Ghi riêng dòng TRƯỚC/SAU (file + mốc) – tìm động tác lặp lại ở đầu và cuối take dài.",
+    "Đủ quy trình quan trọng hơn ngắn: mọi hành động có trong source đều có cảnh, đúng thứ tự thật – hook → sản phẩm → hộp (trước, sau) → mở hộp → lấy từng món → bóc màng bọc (nếu có) → mở nắp → lấy dụng cụ → mở nắp trong / lột màng (nếu có) → lấy sản phẩm → thấy sản phẩm trên dụng cụ → dùng thử từng vùng (má, dưới mắt, trán/thái dương, mũi, quanh miệng/cằm, môi – vùng nào source có) → so sánh → kết quả → kết. Chỉ bỏ tay mò, đứng yên, bản trùng, khung nhoè. Thường 18–24 cảnh, 35–60 s. Cuối source.txt ghi '# THIẾU:' bước source chưa trọn để báo quay bổ sung.",
+    "Hook là kết quả trên mặt người nhìn máy, kèm tiêu đề đọc trọn ≥ 0.5 s; ảnh bìa (coverFrame) mặt nhìn máy, mắt không bị tiêu đề che. Flat lay ngay sau. Hook và kết quả là 2 take khác động tác.",
+    "Mỗi cảnh vào lúc hành động đang diễn ra (nắp đang bật, đồ đang nhấc, màng đang bóc), ra khi đã thấy KẾT QUẢ (sản phẩm trên dụng cụ, lõi lộ hết). Tốc độ: hành động lộ màu/kết cấu/kết quả và so sánh 1x; hành động đồ vật chậm > 3 s tối đa 1.25x; thoa take dài > 3 s 1.5–1.75x, vùng ngắn 1x. Không cắt cụt hành động. Không cắt giữa cử chỉ: tay đang đưa lên chỉ/chạm thì kéo tới khi chỉ xong và giữ ≥ 0.3 s (hook cũng vậy).",
+    "Không jump cut: 2 cảnh liền nhau cùng clip nối đúng khung; 2 hành động khác nhau của cùng take (đồ vật/tay) cách xa → nối blur 8 frame để lược thời gian; 2 take cùng vật cùng khung → vào lúc bố cục đã khác, nối cut. Thoa dài giữ 1 take.",
+    "So sánh: người xem tự so: TRƯỚC = da hoàn toàn chưa dùng (đầu take thoa vùng đó, trước khi bông chạm) → SAU = vùng đó đã dùng XONG (cuối take/take kế cùng góc, ngón chỉ vào vùng đã xong) – mảng vừa dặm 1 lần không phải SAU; slider (sliderStop để cùng vùng da ở 2 nửa) + nhãn TRƯỚC/SAU; khung nửa chưa/nửa rồi chỉ khi bên đã dùng xong và thấy khác rõ (sideLabels); không có → chia đôi compare; mỗi bên đứng riêng ≥ 1 s. Cặp nhìn gần như y hệt → không dùng; phụ đề chỉ tả cái thấy được. Tìm cặp dàn sẵn trước: đầu take thoa dài (mặt mộc + ngón chỉ) ↔ cuối cùng take (lặp lại đúng động tác trên da đã dùng xong, thường 10–25 s cuối) – xem hết đuôi take.",
+    "Chuyển cảnh: đồ vật/tay hoà soft 3 frame; mặt → mặt cut; blur 8 frame cạnh cảnh tĩnh hoặc để lược thời gian cùng take; slider cho trước/sau; không dip.",
+    "Không lặp cảnh, mỗi hành động 1 take tốt nhất (nét, đúng màu, thấy mặt); cảnh mặt xem từng 0.125 s tới khung cuối.",
+    "Phụ đề chỉ nêu điều thấy được: ≤ 8 chữ khi hiện ~2 s, ≤ 12 chữ khi ≥ 3 s, ở ~23% từ trên, gõ xong và đọc trọn ≥ 1 s; chuỗi cảnh hành động ngắn dùng 1 câu kéo qua nhiều cảnh (captionShots). Tiếng gốc tắt, chỉ tiếng tự thêm. Màu đồng bộ, màu lõi đúng thật."
+  ]
+}

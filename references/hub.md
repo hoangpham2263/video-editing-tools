@@ -40,4 +40,4 @@ Tools Hub/Video Editing Tools/
 | `create-sample "<tên>"` | tạo mục video mẫu |
 | `type <mã> <product\|sample>` | đổi loại (tự chuyển thư mục Drive) |
 
-Video mẫu @thokunrw: `video-mau-thokunrw-phan-tich-style-o3e6` (`pull` về để phân tích style khi cần).
+Video mẫu gốc của khung Review: mục video mẫu `video-mau-thokunrw-phan-tich-style-o3e6` trên Hub (`pull` về để phân tích style khi cần; mã cũ của Hub, chưa đổi).

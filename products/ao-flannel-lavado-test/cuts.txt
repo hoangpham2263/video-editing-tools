@@ -1,0 +1,6 @@
+# file start dur name
+s1.mp4 0.3 3.0 01_bia
+s2.mp4 0.2 3.0 02_cham
+s4.mp4 0.2 3.0 03_vai
+s5.mp4 0.2 3.0 04_tui
+s3.mp4 0.3 3.0 05_mac

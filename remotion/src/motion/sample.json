@@ -1,0 +1,120 @@
+{
+  "template": "ai-tool-spotlight",
+  "handle": "@hoangpham",
+  "series": "OPEN-SOURCE AI",
+  "source": "https://github.com/microsoft/markitdown",
+  "scenes": [
+    {
+      "kind": "hook",
+      "label": "HOOK",
+      "kicker": "Dừng lại 3 giây",
+      "title": "Đưa file PDF cho AI mà nó đọc lộn xộn?",
+      "highlight": "lộn xộn",
+      "big": "Copy & Dán",
+      "bigNote": "cách cũ: dán từng trang cho AI",
+      "strike": true,
+      "spoken": "Đừng copy dán từng trang PDF cho AI nữa!",
+      "accent": ["PDF", "AI"]
+    },
+    {
+      "kind": "repo",
+      "label": "REPO",
+      "owner": "microsoft",
+      "repo": "markitdown",
+      "stars": 198639,
+      "starsNote": "SAO GITHUB · MÃ NGUỒN MỞ",
+      "chips": [
+        { "title": "MIT", "sub": "miễn phí" },
+        { "title": "Python", "sub": "3.10 – 3.14" },
+        { "title": "AutoGen", "sub": "team Microsoft" }
+      ],
+      "spoken": "Đây là MarkItDown của Microsoft, gần hai trăm nghìn sao GitHub, mã nguồn mở và miễn phí.",
+      "display": "Đây là MarkItDown của Microsoft, gần 200K sao GitHub, mã nguồn mở và miễn phí.",
+      "accent": ["MarkItDown", "200K"]
+    },
+    {
+      "kind": "grid",
+      "label": "ĐỌC GÌ",
+      "kicker": "Hỗ trợ",
+      "title": "Mọi loại file → Markdown",
+      "highlight": "Markdown",
+      "items": [
+        { "title": ".pdf", "sub": "PDF" },
+        { "title": ".docx", "sub": "Word" },
+        { "title": ".xlsx", "sub": "Excel" },
+        { "title": ".pptx", "sub": "PowerPoint" },
+        { "title": ".html", "sub": "Trang web" },
+        { "title": ".csv", "sub": "CSV, JSON" },
+        { "title": ".zip", "sub": "File nén" },
+        { "title": ".epub", "sub": "Sách" },
+        { "title": "YT", "sub": "Link YouTube" }
+      ],
+      "spoken": "Nó đổi PDF, Word, Excel, PowerPoint, trang web, cả link YouTube thành Markdown gọn gàng cho AI.",
+      "accent": ["Markdown"]
+    },
+    {
+      "kind": "terminal",
+      "label": "DÙNG THẬT",
+      "kicker": "Cách dùng",
+      "title": "Cài 1 lệnh, đổi 1 lệnh",
+      "highlight": "1 lệnh",
+      "lines": [
+        { "type": "cmd", "text": "pip install 'markitdown[all]'" },
+        { "type": "cmd", "text": "markitdown bao-cao.pdf -o bao-cao.md" },
+        { "type": "cmd", "text": "head -4 bao-cao.md" },
+        { "type": "out", "text": "# Báo cáo quý 4" },
+        { "type": "out", "text": "| Mục | Q3 | Q4 |" },
+        { "type": "out", "text": "| Doanh thu | 10,2 tỷ | 12,4 tỷ |" }
+      ],
+      "stats": [
+        { "value": "pip", "label": "cài đặt" },
+        { "value": "CLI", "label": "hoặc Python" },
+        { "value": ".md", "label": "giữ bảng" }
+      ],
+      "spoken": "Cài bằng một lệnh pip, rồi gõ markitdown kèm tên file là có file Markdown, giữ nguyên tiêu đề và bảng.",
+      "accent": ["markitdown", "Markdown"]
+    },
+    {
+      "kind": "compare",
+      "label": "VÌ SAO",
+      "kicker": "Khác biệt",
+      "title": "AI hiểu đúng bảng biểu",
+      "highlight": "bảng biểu",
+      "before": { "label": "Copy từ PDF", "lines": ["Báo cáo quý 4 Mục Q3 Q4", "Doanh thu10,2 tỷ12,4 tỷ"] },
+      "after": { "label": "MarkItDown", "lines": ["| Mục | Q3 | Q4 |", "| Doanh thu | 10,2 tỷ | 12,4 tỷ |"] },
+      "note": "Markdown gọn, tiết kiệm token",
+      "spoken": "Copy từ PDF thì bảng bị dính chữ. Markdown giữ đúng cấu trúc, lại tiết kiệm token hơn.",
+      "accent": ["Markdown", "token"]
+    },
+    {
+      "kind": "list",
+      "label": "BONUS",
+      "kicker": "Cho dân AI agent",
+      "title": "Có sẵn server MCP",
+      "highlight": "MCP",
+      "items": [
+        { "title": "pip install markitdown-mcp", "sub": "chạy trên máy của bạn" },
+        { "title": "convert_to_markdown", "sub": "agent tự đọc file hoặc link" },
+        { "title": "App hỗ trợ MCP", "sub": "vd: Claude Desktop" }
+      ],
+      "spoken": "Bonus: có sẵn gói markitdown MCP, cho AI agent tự gọi để đọc file và link giúp bạn.",
+      "accent": ["MCP"]
+    },
+    {
+      "kind": "cta",
+      "label": "LƯU LẠI",
+      "kicker": "Thử ngay",
+      "title": "Bộ lệnh MarkItDown",
+      "highlight": "MarkItDown",
+      "items": [
+        { "label": "Repo", "code": "github.com/microsoft/markitdown" },
+        { "label": "Cài", "code": "pip install 'markitdown[all]'" },
+        { "label": "Đổi file", "code": "markitdown file.pdf -o file.md" }
+      ],
+      "button": "Bình luận \"MD\" để xem thêm tool AI",
+      "spoken": "Lưu lại để thử nhé. Bình luận chữ MD, mình làm thêm nhiều tool AI miễn phí khác.",
+      "display": "Lưu lại để thử nhé. Bình luận chữ \"MD\", mình làm thêm nhiều tool AI miễn phí khác.",
+      "accent": ["\"MD\""]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# file  bắt-đầu  độ-dài  tên-xuất
+IMG_4070.MOV 0.3 3.2 01_bia
+IMG_4071.MOV 2.4 3.0 02_mo_hop
+IMG_4071.MOV 5.5 3.0 03_huong_dan
+IMG_4071.MOV 10.0 3.0 04_cac_goi
+IMG_4078.MOV 1.0 3.0 05_goi_matcha
+IMG_4072.MOV 3.0 3.0 06_dap_trung
+IMG_4073.MOV 6.0 3.0 07_cho_duong
+IMG_4074.MOV 0.8 3.0 08_goi_con_lai
+IMG_4075.MOV 0.6 3.0 09_khuay
+IMG_4077.MOV 10.0 3.0 10_danh_min
+IMG_4079.MOV 8.0 3.0 11_ray_bot
+IMG_4080.MOV 8.0 3.0 12_tron
+IMG_4081.MOV 6.0 3.0 13_nhao
+IMG_4081.MOV 70.0 3.0 14_nhao_khoi
+IMG_4082.MOV 4.0 3.0 15_boc_mang
+IMG_4082.MOV 17.5 3.0 16_ket
