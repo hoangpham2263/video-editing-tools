@@ -125,10 +125,19 @@ refreshStars();
 console.log("2/5 Giọng đọc");
 // Giọng: template.voice (+ script.voice ghi đè). byKind: tốc độ/cao độ riêng theo loại cảnh để có nhấn nhá (hook nhanh, cao; cta chậm, ấm).
 const vi = args.indexOf("--voice");
-const voice = { ...tpl.voice, ...(script.voice ?? {}), ...(vi >= 0 ? { name: args[vi + 1] } : {}) };
+// --voice "vieneu:Hải Đăng" | "vi-VN-HoaiMyNeural" (edge). engine "vieneu" = VieNeu-TTS trên máy (có ngữ điệu, ~/.venvs/vieneu).
+const flagVoice = vi >= 0 ? args[vi + 1] : "";
+let voice = { ...tpl.voice, ...(script.voice ?? {}), ...(flagVoice ? (flagVoice.startsWith("vieneu:") ? { engine: "vieneu", name: flagVoice.slice(7) } : { engine: "edge", name: flagVoice }) : {}) };
+const vieneuPy = path.join(os.homedir(), ".venvs/vieneu/bin/python");
+if (voice.engine === "vieneu" && !existsSync(vieneuPy)) {
+  // Chưa cài VieNeu: dùng giọng Edge dự phòng của template (cài: python3 -m venv ~/.venvs/vieneu && ~/.venvs/vieneu/bin/pip install vieneu).
+  console.log("  chưa cài VieNeu → dùng giọng Edge dự phòng");
+  voice = { ...voice, engine: "edge", ...(voice.edgeFallback ?? { name: "vi-VN-NamMinhNeural", rate: "+8%" }) };
+}
+voice.rate ??= voice.edgeFallback?.rate ?? "+8%";
 const lines = script.scenes.map((s, i) => {
   const k = voice.byKind?.[s.kind] ?? {};
-  return { id: `s${String(i + 1).padStart(2, "0")}`, text: s.spoken, voice: voice.name, rate: s.rate ?? k.rate ?? voice.rate, pitch: s.pitch ?? k.pitch ?? voice.pitch ?? "+0Hz" };
+  return { id: `s${String(i + 1).padStart(2, "0")}`, text: s.spoken, engine: voice.engine ?? "edge", voice: voice.name, rate: s.rate ?? k.rate ?? voice.rate, pitch: s.pitch ?? k.pitch ?? voice.pitch ?? "+0Hz" };
 });
 const linesFile = path.join(W, "lines.json");
 writeFileSync(linesFile, JSON.stringify(lines));
@@ -137,7 +146,9 @@ const voiceCache = path.join(PUB, "lines.json");
 const sameLines = existsSync(voiceCache) && readFileSync(voiceCache, "utf8") === JSON.stringify(lines) && lines.every((l) => existsSync(path.join(PUB, `${l.id}.mp3`)));
 if (args.includes("--reuse-voice") && sameLines) console.log("  giữ giọng đã đọc");
 else {
-  const tts = spawnSync("python3", [path.join(ROOT, "scripts/extras/tts.py"), linesFile, PUB, voice.name, voice.rate], { stdio: "inherit" });
+  const tts = voice.engine === "vieneu"
+    ? spawnSync(vieneuPy, [path.join(ROOT, "scripts/extras/tts_vieneu.py"), linesFile, PUB, voice.name, String(voice.temperature ?? 0.5)], { stdio: "inherit" })
+    : spawnSync("python3", [path.join(ROOT, "scripts/extras/tts.py"), linesFile, PUB, voice.name, voice.rate], { stdio: "inherit" });
   if (tts.status !== 0) die("Giọng đọc lỗi");
   writeFileSync(voiceCache, JSON.stringify(lines));
 }
