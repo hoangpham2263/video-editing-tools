@@ -1,7 +1,7 @@
 """Giọng đọc tiếng Việt (Edge TTS, miễn phí) kèm mốc thời gian từng từ – motion-build.mjs gọi.
 
 Dùng: python3 scripts/extras/tts.py <lines.json> <thư mục ra> [giọng] [tốc độ]
-lines.json: [{"id": "s01", "text": "câu nói"}, ...]
+lines.json: [{"id": "s01", "text": "câu nói", "voice"?, "rate"?, "pitch"?}, ...] (mỗi câu được có giọng/tốc độ/cao độ riêng)
 Ra: <id>.mp3 và <id>.words.json ([{"text", "start", "end"}], giây).
 """
 import asyncio
@@ -21,7 +21,7 @@ out.mkdir(parents=True, exist_ok=True)
 async def one(item):
     for attempt in range(6):
         try:
-            comm = edge_tts.Communicate(item["text"], voice, rate=rate, boundary="WordBoundary")
+            comm = edge_tts.Communicate(item["text"], item.get("voice") or voice, rate=item.get("rate") or rate, pitch=item.get("pitch") or "+0Hz", boundary="WordBoundary")
             audio, words = bytearray(), []
             async for chunk in comm.stream():
                 if chunk["type"] == "audio":

@@ -5,7 +5,17 @@
   "mode": "motion",
   "composition": "Motion",
   "useFor": "Giới thiệu 1 tool / repo AI hoặc open-source cho kênh cá nhân (TikTok, Reels, Shorts): không cần quay, giọng đọc AI tiếng Việt, phụ đề theo từng từ, thẻ hiệu ứng. Đầu vào: 1 ý tưởng ở Personal Socials (link repo hoặc trang tool).",
-  "voice": { "name": "vi-VN-NamMinhNeural", "rate": "+8%" },
+  "voice": {
+    "name": "vi-VN-NamMinhNeural",
+    "rate": "+8%",
+    "byKind": {
+      "hook": { "rate": "+16%", "pitch": "+8Hz" },
+      "repo": { "rate": "+10%", "pitch": "+3Hz" },
+      "terminal": { "rate": "+6%", "pitch": "+0Hz" },
+      "compare": { "rate": "+8%", "pitch": "+4Hz" },
+      "cta": { "rate": "+2%", "pitch": "-2Hz" }
+    }
+  },
   "accent": "#38D9F5",
   "seconds": [28, 55],
   "scenes": [5, 8],

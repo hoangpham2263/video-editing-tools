@@ -123,7 +123,13 @@ console.log("1/5 Số liệu");
 refreshStars();
 
 console.log("2/5 Giọng đọc");
-const lines = script.scenes.map((s, i) => ({ id: `s${String(i + 1).padStart(2, "0")}`, text: s.spoken }));
+// Giọng: template.voice (+ script.voice ghi đè). byKind: tốc độ/cao độ riêng theo loại cảnh để có nhấn nhá (hook nhanh, cao; cta chậm, ấm).
+const vi = args.indexOf("--voice");
+const voice = { ...tpl.voice, ...(script.voice ?? {}), ...(vi >= 0 ? { name: args[vi + 1] } : {}) };
+const lines = script.scenes.map((s, i) => {
+  const k = voice.byKind?.[s.kind] ?? {};
+  return { id: `s${String(i + 1).padStart(2, "0")}`, text: s.spoken, voice: voice.name, rate: s.rate ?? k.rate ?? voice.rate, pitch: s.pitch ?? k.pitch ?? voice.pitch ?? "+0Hz" };
+});
 const linesFile = path.join(W, "lines.json");
 writeFileSync(linesFile, JSON.stringify(lines));
 // --reuse-voice: giữ giọng đã đọc (chỉ khi spoken không đổi) – để dựng lại nhanh sau khi sửa hình.
@@ -131,7 +137,7 @@ const voiceCache = path.join(PUB, "lines.json");
 const sameLines = existsSync(voiceCache) && readFileSync(voiceCache, "utf8") === JSON.stringify(lines) && lines.every((l) => existsSync(path.join(PUB, `${l.id}.mp3`)));
 if (args.includes("--reuse-voice") && sameLines) console.log("  giữ giọng đã đọc");
 else {
-  const tts = spawnSync("python3", [path.join(ROOT, "scripts/extras/tts.py"), linesFile, PUB, tpl.voice.name, tpl.voice.rate], { stdio: "inherit" });
+  const tts = spawnSync("python3", [path.join(ROOT, "scripts/extras/tts.py"), linesFile, PUB, voice.name, voice.rate], { stdio: "inherit" });
   if (tts.status !== 0) die("Giọng đọc lỗi");
   writeFileSync(voiceCache, JSON.stringify(lines));
 }
