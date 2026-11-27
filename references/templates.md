@@ -37,7 +37,10 @@ Skill dùng template `edit` và `motion`. `node scripts/check.mjs --templates` l
 3. **Chọn loại**:
    - `flow`: giữ prompt từng cảnh, thêm Men/Women prompt.
    - `edit`: viết `templates/<slug>.json` trong skill từ video mẫu (xem từng giây, chia phần, ghi số cảnh + cách chọn cảnh + phụ đề); template Video Studio chỉ ghi `edit.slug` + `edit.useFor` + `edit.skill` (phần `scenes[]` của nó chỉ để hiện trong thư viện, không dùng khi dựng source).
-4. **Dựng 1 video thật** theo template (`flow`: Make video; `edit`: skill này).
-5. **Người dùng duyệt** video đó → gắn tag `verified` → template thành "Sẵn sàng".
+   - `motion`: viết `templates/motion/<slug>.json` ([motion.md](motion.md)).
+4. **Đăng ký vào Video Studio** (mọi template skill, mỗi lần sửa json): trong app `pnpm motion template ~/Workspace/video-editing-tools/templates/<slug>.json` (hoặc `templates/motion/<slug>.json`). Lệnh tạo/cập nhật template cùng tên, chỉ làm mới link công thức (giữ cảnh, mô tả, tag `verified`), ghi `studioId` vào file json.
+   Template chỉ hiện trong thư viện khi có video mẫu: `pnpm motion sample <studioId> <referenceId|file.mp4>` (video mẫu gốc trong Sources; không còn video gốc thì dùng video thật đã dựng bằng template).
+5. **Dựng 1 video thật** theo template (`flow`: Make video; `edit`, `motion`: skill này).
+6. **Người dùng duyệt** video đó → gắn tag `verified` → template thành "Sẵn sàng".
 
-Chưa qua bước 5 thì template vẫn "Đang phát triển" và không coi là chuẩn.
+Chưa qua bước 6 thì template vẫn "Đang phát triển" và không coi là chuẩn.

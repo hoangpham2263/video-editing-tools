@@ -47,7 +47,7 @@ work/<mã>/source|out                 file tạm (gitignore)
    - Ghi `products/<mã>/source.txt`: mọi file 1 dòng `file  phần  chọn|dự phòng|bỏ  mốc từng hành động + lý do` (check.mjs báo lỗi nếu thiếu file).
    - Cuối file: `# THIẾU: …` bước chưa trọn trong source (vd túi refill lấy ra nhưng không quay cảnh khui) hoặc `# THIẾU: không` – báo người dùng ở bước 9.
    - Đây là bộ quy tắc chung cho MỌI sản phẩm/source mới, không riêng sản phẩm mẫu.
-3. **Chọn template**: `node scripts/check.mjs --templates`, chọn template dựng source khớp `useFor`; đọc `templates/<slug>.json` (parts + rules). Không khớp → báo người dùng, train template mới (`references/templates.md`).
+3. **Chọn template**: `node scripts/check.mjs --templates`, chọn template dựng source khớp `useFor`; đọc `templates/<slug>.json` (parts + rules). Không khớp → báo người dùng, train template mới (`references/templates.md`). Sửa hay thêm template nào thì đăng ký lại vào Video Studio ngay (`pnpm motion template <json>` trong app) để lần sau dùng lại được.
 4. **Lập kế hoạch cảnh (storyboard)** trước khi cắt – theo `rules.md` "Chọn cảnh như editor" + "Chuyển cảnh":
    - đi từng phần của template, mỗi phần chọn take tốt nhất từ `source.txt`;
    - **điểm vào = lúc hành động đang diễn ra** (nắp đang bật, bông đang chạm), cắt bỏ đoạn tay mò; **điểm ra** trước khi tay rút về;
