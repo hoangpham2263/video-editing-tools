@@ -84,7 +84,7 @@ Người dùng góp ý: sửa `cuts.txt`/`props.json`, chạy lại `build.sh <m
 
 ## Review quần áo (người mẫu AI) – 1 template duy nhất
 
-Đọc [references/clothing-review.md](references/clothing-review.md) (10 bước, cổng kiểm) trước khi làm. Template `templates/flow/clothing-review.json` (Video Studio: **Clothing Review**); prompt sinh bằng `node scripts/review-prompt.mjs <mã>`, dựng bằng `node scripts/review-build.mjs <mã>`. Muốn đổi kiểu: sửa chính template này, không tạo biến thể.
+Đọc [references/clothing-review.md](references/clothing-review.md) (10 bước, cổng kiểm) trước khi làm. Template `templates/flow/clothing-review.json` (Video Studio: **Clothing Review**); `<mã>` = mã Hub (`hub.mjs create` trước). Prompt: `node scripts/review-prompt.mjs <mã>`; tải từ Flow về: `node scripts/review-take.mjs <mã> still|clip`; dựng: `node scripts/review-build.mjs <mã>`; QA PASS rồi lưu: `… --push`. Muốn đổi kiểu: sửa chính template này, không tạo biến thể.
 
 ## Không làm
 

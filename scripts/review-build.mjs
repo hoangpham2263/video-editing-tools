@@ -3,12 +3,13 @@
 // Music: generated royalty-free beat on the cut grid (scripts/extras/make_music_trend.py).
 // Visible marks: the still is cleaned before video (skill remove-watermark); the clip's fixed mark is undone here (unsparkle_video.py).
 import {execFileSync} from 'node:child_process';
-import {mkdirSync, readFileSync, writeFileSync, existsSync} from 'node:fs';
+import {mkdirSync, readFileSync, writeFileSync, existsSync, statSync} from 'node:fs';
 import path from 'node:path';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const code = process.argv[2];
-if (!code) throw new Error('usage: node scripts/review-build.mjs <mã>');
+if (!code) throw new Error('usage: node scripts/review-build.mjs <mã> [--push]');
+const push = process.argv.includes('--push');
 const json = (...f) => JSON.parse(readFileSync(path.join(root, ...f), 'utf8'));
 const tpl = json('templates/flow/clothing-review.json');
 const item = json('products', code, 'review.json');
@@ -37,6 +38,19 @@ const mp4 = path.join(out, `${code}.mp4`);
 execFileSync('npx', ['remotion', 'render', 'src/clothing-review/index.ts', 'ClothingReview', mp4, `--props=${props}`, '--crf=18', '--log=error'], {cwd: path.join(root, 'remotion'), stdio: 'inherit'});
 execFileSync('ffmpeg', ['-v', 'error', '-y', '-ss', '1.0', '-i', mp4, '-frames:v', '1', path.join(out, `${code}_cover.png`)]);
 execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', mp4, '-vf', 'fps=2,scale=216:-2,tile=6x5', '-frames:v', '1', path.join(out, `${code}_qa.png`)]);
-console.log(mp4);
+
 // corner check: bottom right of the finished video with contrast raised, so a leftover mark shows
 execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', mp4, '-vf', 'fps=1,crop=480:560:600:1360,eq=contrast=1.8,scale=240:-2,tile=5x3', '-frames:v', '1', path.join(out, `${code}_corner.png`)]);
+// --push: save to the Hub (code = Hub code). Sources: product photo, cleaned start still, the clip. Results: video + cover.
+// A result already on the Hub with the same name and size is skipped, so a re-run never duplicates.
+if (push) {
+  const hub = (...a) => execFileSync('node', ['scripts/hub.mjs', ...a], {cwd: root, stdio: 'inherit'});
+  const sources = ['product.jpg', 'studio/start.png', 'main.mp4'].map((f) => path.join(src, f)).filter(existsSync);
+  hub('push-source', code, ...sources);
+  const have = JSON.parse(execFileSync('node', ['-e', `fetch(process.argv[1],{headers:{origin:'https://hoangpham.is-a.dev'}}).then(r=>r.json()).then(d=>console.log(JSON.stringify(d.files||[])))`,
+    `${process.env.REVIEW_HUB_API || 'https://tools-hub-api.hoangpham2263.workers.dev'}/api/video-editing-tools/${code}`]).toString());
+  const results = [mp4, path.join(out, `${code}_cover.png`)].filter((f) => !have.some((h) => h.kind === 'result' && h.name === path.basename(f) && Number(h.size) === statSync(f).size));
+  if (results.length) hub('push', code, ...results);
+  else console.log('= result already on the Hub');
+}
+console.log(mp4);
