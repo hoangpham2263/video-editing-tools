@@ -17,7 +17,7 @@
     "street": "a photo studio with a muted olive-beige limewash backdrop and polished concrete floor, one large softbox from front right, a single dried plant far behind and out of focus",
     "sport": "a photo studio with a cool stone-grey seamless backdrop and matching floor, two soft strip lights, a clean empty space behind"
   },
-  "image": "Photorealistic vertical 9:16 studio fashion photograph of a slim Vietnamese man. The top edge of the frame cuts the head off at the chin: no face, only the neck and the bottom of the chin. CAMERA: straight on at chest height, 50mm look, framed from the chin down to mid-thigh, the person centred and taking only about 70% of the frame width, with plain background about 15% wide on each side of the arms. POSE: stands square to the camera, both hands relaxed in the trouser pockets, shoulders level. GARMENT (copy exactly from the attached product photo, invent nothing): {garment}. Worn with {inner} and {bottom}. SETTING: {setting}. No jewellery, no necklace, no watch. Neutral white balance so the garment colour stays true. No text overlay.",
+  "image": "Photorealistic vertical 9:16 studio fashion photograph of a slim Vietnamese man. The top edge of the frame cuts the head off at the chin: no face, only the neck and the bottom of the chin. CAMERA: straight on at chest height, 50mm look, a full-length wide shot taken from about four metres away: from the chin down to the shoes, the man small in the middle of the frame with wide empty studio background on both sides and above the shoes. POSE: stands square to the camera, both hands relaxed in the trouser pockets, shoulders level. GARMENT (copy exactly from the attached product photo, invent nothing): {garment}. Worn with {inner} and {bottom}. SETTING: {setting}. No jewellery, no necklace, no watch. Neutral white balance so the garment colour stays true. No text overlay.",
   "video": {
     "head": "Cinematography: vertical 9:16 fashion film, 50mm lens at chest height, smooth gimbal camera, the same framing as the first frame, the head always above the top edge of the frame. Subject: the man from the first frame, wearing the same {short}, {inner} and {bottom}. He moves like a real relaxed person, natural weight shifts, continuous unhurried motion, never frozen.",
     "timeline": [
@@ -56,8 +56,8 @@
   },
   "rules": [
     "One clip per video; each angle appears exactly once, in clip order; if the end of the clip is unusable, stop the video early (beats in review.json), never repeat",
-    "Framing comes from the start still (prompt): chin to mid-thigh, person about 70% of the frame width, background beside both arms; check the margin (>= ~10% each side) on the still before spending video credits; stills are free, regenerate until it is right",
-    "Both shoulders and sleeve ends stay fully in frame in every shot: camera zoom 1.03-1.18; show details by a gentle push, never by cropping the shoulders",
+    "Framing comes from the start still (prompt): full-length from the chin to the shoes, shot from far back (models ignore width percentages); check the background beside both arms (>= ~15% each side) on the still before spending video credits; stills are free, regenerate until it is right",
+    "Both shoulders and sleeve ends stay fully in frame in every shot: camera zoom about 1.1-1.3 on the full-length still, as long as both arms keep a margin in the output; show details by a gentle push, never by cropping the shoulders",
     "Hook: the person moving naturally, real speed. Order: look first, then introduce. Loop: the last camera key matches the first so it loops into the hook",
     "Studio setting chosen from the product (settings.*): mid-tone backdrop, never white",
     "Face: eyes never in frame (mouth or nose tip at the top edge is tolerated). Hands never grab, pull, pinch or lift the garment (the clip ends with arms hanging, not hands going into pockets); never show the back",
@@ -77,57 +77,57 @@
   "camera": [
     [
       0,
-      1.06,
+      1.14,
       0.5,
-      0.5
+      0.42
     ],
     [
       4,
-      1.1,
+      1.18,
       0.5,
-      0.48
+      0.41
     ],
     [
       8.5,
-      1.15,
+      1.24,
       0.5,
-      0.45
+      0.39
     ],
     [
       12,
-      1.15,
+      1.24,
       0.5,
-      0.45
+      0.39
     ],
     [
       15.5,
-      1.18,
+      1.3,
       0.51,
-      0.43
+      0.38
     ],
     [
       19,
-      1.18,
+      1.3,
       0.51,
-      0.43
+      0.38
     ],
     [
       23,
-      1.16,
+      1.26,
       0.5,
-      0.44
+      0.39
     ],
     [
       26.5,
-      1.1,
+      1.18,
       0.5,
-      0.48
+      0.41
     ],
     [
       29,
-      1.06,
+      1.14,
       0.5,
-      0.5
+      0.42
     ]
   ]
 }
