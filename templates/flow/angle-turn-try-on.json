@@ -1,0 +1,62 @@
+{
+  "slug": "angle-turn-try-on",
+  "name": "Angle Turn Try-On",
+  "mode": "flow",
+  "useFor": "A shirt or jacket with one clean product photo: an AI model wears it, shows three angles, cut on the beat with a price end card.",
+  "build": "node scripts/angle-build.mjs <mã>  (products/<mã>/angle.json; remotion/src/angle)",
+  "bpm": 120,
+  "seconds": 15,
+  "steps": [
+    "Flow image (Nano Banana, 9:16): model wearing the exact garment from the product photo, then the three quarter and close-up stills",
+    "Flow video (Veo 3.1 Lite, frames, 9:16, x1): one 8 s clip per still, saved as front.mp4, turn.mp4, close.mp4",
+    "Check frames: cut out any back view (invented), ghosted frame or changed garment",
+    "angle.json: choose in-points per beat, tags, end card with the current price; build; QA"
+  ],
+  "rules": [
+    "One garment only, same in every clip",
+    "Never show an angle the product photo does not show (no back view)",
+    "Face stays out of frame",
+    "Check the price on the product page before posting",
+    "Turn on the platform AI label when posting",
+    "Crop off generator marks (angle.json \"clean\" = rows to keep, no delogo patch) and check the corners of the final video"
+  ],
+  "scenes": [
+    {
+      "title": "Front: shake the open edges",
+      "seconds": 5,
+      "shotType": "medium",
+      "cameraMotion": "static",
+      "effect": "",
+      "transition": "cut",
+      "captionStyle": "none",
+      "caption": "",
+      "prompt": "A slim man wears the {garment} open over a plain white t-shirt with black trousers, framed chin to mid-thigh, standing front on, bright studio. The {colour} {garment} stays exactly the same as the reference: same collar, pockets, {detail} and cuffs; it is never taken off. The face stays above the frame. Vertical 9:16 phone footage, soft daylight, no text, no watermark.",
+      "motion": "He holds both front edges and gives them two light flicks so the fabric swings, then turns a little left and right. The {colour} {garment} stays exactly the same as the reference: same collar, pockets, {detail} and cuffs; it is never taken off. The face stays above the frame. Vertical 9:16 phone footage, soft daylight, no text, no watermark."
+    },
+    {
+      "title": "Three quarter turn",
+      "seconds": 5,
+      "shotType": "medium",
+      "cameraMotion": "static",
+      "effect": "",
+      "transition": "cut",
+      "captionStyle": "none",
+      "caption": "",
+      "prompt": "The same man and {garment}, turned three quarters, one hand in the trouser pocket. The {colour} {garment} stays exactly the same as the reference: same collar, pockets, {detail} and cuffs; it is never taken off. The face stays above the frame. Vertical 9:16 phone footage, soft daylight, no text, no watermark.",
+      "motion": "He slowly rotates towards side profile and back to almost front. The {colour} {garment} stays exactly the same as the reference: same collar, pockets, {detail} and cuffs; it is never taken off. The face stays above the frame. Vertical 9:16 phone footage, soft daylight, no text, no watermark."
+    },
+    {
+      "title": "Close: placket and chest pocket",
+      "seconds": 5,
+      "shotType": "close-up",
+      "cameraMotion": "push-in",
+      "effect": "",
+      "transition": "cut",
+      "captionStyle": "none",
+      "caption": "",
+      "prompt": "Close-up of the same {garment}: collar, placket, chest pocket and {detail}, one hand holding the edge. The {colour} {garment} stays exactly the same as the reference: same collar, pockets, {detail} and cuffs; it is never taken off. The face stays above the frame. Vertical 9:16 phone footage, soft daylight, no text, no watermark.",
+      "motion": "The hand runs down the placket, pulls the edge out once with a light shake and lets it fall back. The {colour} {garment} stays exactly the same as the reference: same collar, pockets, {detail} and cuffs; it is never taken off. The face stays above the frame. Vertical 9:16 phone footage, soft daylight, no text, no watermark."
+    }
+  ],
+  "studioId": "707fab39-4991-4dd7-af2e-01c431d850dc"
+}

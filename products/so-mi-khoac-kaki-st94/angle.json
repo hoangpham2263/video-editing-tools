@@ -1,0 +1,103 @@
+{
+  "template": "angle-turn-try-on",
+  "code": "so-mi-khoac-kaki-st94",
+  "bpm": 120,
+  "music": "beat.wav",
+  "shots": [
+    {
+      "clip": "front",
+      "from": 1.2,
+      "beats": 4,
+      "zoom": [
+        1.02,
+        1.1
+      ],
+      "origin": "50% 22%",
+      "title": [
+        "SƠ MI KHOÁC KAKI",
+        "mặc ngoài áo thun là xong"
+      ]
+    },
+    {
+      "clip": "turn",
+      "from": 0.1,
+      "beats": 4,
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "tag": "Xoay nghiêng xem phom"
+    },
+    {
+      "clip": "close",
+      "from": 0.3,
+      "beats": 4,
+      "zoom": [
+        1.0,
+        1.04
+      ],
+      "tag": "Chất kaki, nút cài trước",
+      "origin": "100% 40%"
+    },
+    {
+      "clip": "close",
+      "from": 6.0,
+      "beats": 4,
+      "zoom": [
+        1.16,
+        1.22
+      ],
+      "origin": "100% 28%",
+      "rate": 0.9,
+      "tag": "Túi ngực có nắp, chữ trước ngực"
+    },
+    {
+      "clip": "turn",
+      "from": 5.4,
+      "beats": 4,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "tag": "Phối quần đen gọn gàng"
+    },
+    {
+      "clip": "close",
+      "from": 3.9,
+      "beats": 2,
+      "zoom": [
+        1.0,
+        1.04
+      ],
+      "origin": "100% 55%",
+      "shake": true
+    },
+    {
+      "clip": "front",
+      "from": 6.6,
+      "beats": 2,
+      "zoom": [
+        1.12,
+        1.2
+      ],
+      "origin": "50% 22%",
+      "shake": true
+    }
+  ],
+  "end": {
+    "beats": 6,
+    "name": "Sơ mi khoác kaki ST94",
+    "price": "135K",
+    "was": "229K",
+    "off": "-41%",
+    "cta": "Xem link bên dưới"
+  },
+  "clean": {
+    "front": 1128,
+    "close": [
+      1128,
+      1
+    ],
+    "turn": 1200
+  }
+}
