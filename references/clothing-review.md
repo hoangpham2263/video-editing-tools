@@ -7,7 +7,7 @@ Nguồn duy nhất: `templates/flow/clothing-review.json`. Prompt **không viế
 | 1 | Chọn sản phẩm, tạo mã | người + AI | link + 1 ảnh rõ, đúng 1 món | `node scripts/hub.mjs create "<tên>"` → **mã Hub** dùng cho mọi thư mục; ảnh → `work/<mã>/source/product.jpg` | ảnh nhiều màu → cắt lấy 1 áo 1 màu; chữ nhỏ trên áo → báo trước |
 | 2 | Điền `products/<mã>/review.json` | AI | ảnh, tên | name, setting, short, garment, inner, bottom, lock | chỉ tả cái thấy trong ảnh |
 | 3 | Chọn bối cảnh | AI | loại đồ | `setting`: casual / office / street / sport | studio, nền trung tính, không trắng |
-| 4 | Ảnh đầu (0 credit) | Flow Nano Banana | prompt `image` + product.jpg | tải 1K → `node scripts/review-take.mjs <mã> still` | đúng màu, cổ, túi, chữ; không mắt; không trang sức/đồng hồ; **ảnh toàn thân từ cằm tới giày, chụp xa; nền hai bên tay ≥ ~15% bề ngang** (sai thì tạo lại, miễn phí) |
+| 4 | Ảnh đầu (0 credit) | Flow Nano Banana | prompt `image` + product.jpg | tải 1K → `node scripts/review-take.mjs <mã> still` | đúng màu, cổ, túi, chữ; không mắt; không trang sức/đồng hồ; **khung cằm tới dưới gối, máy lùi xa một chút; tường hai bên tay ≥ ~8–10% bề ngang** (sai thì tạo lại, miễn phí) |
 | 5 | **Gỡ dấu trên ảnh** | `python3 scripts/unsparkle_video.py still_raw.png start.png` (gỡ cả ngôi sao lẫn nhãn "AI") | PNG bước 4 | `start.png` | nhìn lại góc dưới phải; còn dấu → dừng |
 | 6 | Video (60 credit + 5 tải 1080p) | Flow Omni 1.2 Flash | `start.png` làm khung đầu (15 s không nhận khung cuối) + prompt `video` | 1 clip 15 s, tải 1080p → `node scripts/review-take.mjs <mã> clip` | không mắt, không quay lưng, tay không kéo/véo áo, không nhảy hình, áo không đổi; lỗi → tạo lại tối đa 1 lần, lặp lại lỗi cũ → sửa template |
 | 7 | Dựng | `node scripts/review-build.mjs <mã>` | clip | mp4, `_qa.png`, `_corner.png` | build tự gỡ dấu cố định của clip |
@@ -31,7 +31,7 @@ Clip lệch mốc → ghi `from` trong `review.json`, không sửa template.
 
 ## Dựng mượt
 
-Clip gốc chạy **hết một lần, không cắt**. Chỉ có **một đường máy chậm** qua các mốc `camera` trong template (mỗi lần đổi cỡ cảnh 1,5–2 s, zoom khoảng 1,1–1,3 trên ảnh toàn thân, **hai vai và tay áo luôn trọn trong khung**; mốc cuối = mốc đầu để lặp liền). Không zoom nhanh, không nhoè giả, không rung, không chớp. 24 fps.
+Clip gốc chạy **hết một lần, không cắt**. Chỉ có **một đường máy chậm** qua các mốc `camera` trong template (mỗi lần đổi cỡ cảnh 1,5–2 s, zoom khoảng 1,03–1,12, **hai vai và tay áo luôn trọn trong khung**; mốc cuối = mốc đầu để lặp liền). Không zoom nhanh, không nhoè giả, không rung, không chớp. 24 fps.
 
 ## Khoá (không được bỏ khỏi prompt)
 
@@ -49,7 +49,7 @@ Chỉ gỡ dấu **nhìn thấy** trên nội dung mình tạo; vẫn khai AI kh
 4. Tả cái muốn thấy; không bịa chi tiết ngoài ảnh sản phẩm.
 5. Bối cảnh studio theo loại đồ, nền trung tính không trắng.
 6. Tay không chạm áo ở mọi mốc (cuối clip tay buông, **không đút túi** vì AI hay véo vạt áo); mắt ngoài khung.
-7. Ảnh đầu: toàn thân từ cằm tới giày, chụp xa (model không làm theo phần trăm bề ngang), không trang sức/đồng hồ.
+7. Ảnh đầu: cằm tới dưới gối, máy lùi xa một chút. Đừng dùng phần trăm bề ngang (model bỏ qua) hay toàn thân chụp xa (model xoá mất đầu). Không trang sức/đồng hồ.
 
 ## Lưu ở đâu (một mã cho tất cả)
 
