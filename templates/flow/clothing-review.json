@@ -55,19 +55,19 @@
     "lock": "Context: the same studio set and light as the first frame. Style: photorealistic, true colour, realistic fabric drape. The garment keeps exactly the same {lock} in every frame; hands never grab, pull or lift it; he never shows his back. One continuous shot, clean image without any text overlay."
   },
   "rules": [
-    "One clip per video; each angle appears exactly once, in clip order; if the clip is short, shorten the video, never repeat",
-    "Framing comes from the start still (prompt): chin to mid-thigh, garment centred with space beside the shoulders; the edit only moves gently inside it",
-    "Both shoulders and sleeve ends stay fully in frame in every shot: camera zoom at most 1.18; show details by a gentle push, never by cropping the shoulders",
-    "Hook: the person moving naturally, real speed. Order: look first, then introduce. No empty ending: back to the opening pose, loops into the hook",
-    "Studio setting chosen from the product (settings.*): mid-tone backdrop, never white, so the garment stands out and the marks can be removed cleanly",
-    "Face: eyes never in frame. Hands never grab, pull or lift the garment; never show the back",
+    "One clip per video; each angle appears exactly once, in clip order; if the end of the clip is unusable, stop the video early (beats in review.json), never repeat",
+    "Framing comes from the start still (prompt): chin to mid-thigh, person about 70% of the frame width, background beside both arms; check the margin (>= ~10% each side) on the still before spending video credits; stills are free, regenerate until it is right",
+    "Both shoulders and sleeve ends stay fully in frame in every shot: camera zoom 1.03-1.18; show details by a gentle push, never by cropping the shoulders",
+    "Hook: the person moving naturally, real speed. Order: look first, then introduce. Loop: the last camera key matches the first so it loops into the hook",
+    "Studio setting chosen from the product (settings.*): mid-tone backdrop, never white",
+    "Face: eyes never in frame (mouth or nose tip at the top edge is tolerated). Hands never grab, pull, pinch or lift the garment (the clip ends with arms hanging, not hands going into pockets); never show the back",
+    "No jewellery or watch unless the product is one; the still copies them from shop photos otherwise",
     "One line of text: the garment name. No price, no guessing game, no end card, no voice. Keep the generated beat (120 BPM)",
-    "Visible marks: clean the still before video, run unsparkle_video on the clip (the build does it), then look at the corner check image before delivering",
-    "Independent QA agent until PASS. Turn on the platform AI label when posting. Change this template only; never add variants",
-    "Smooth edit: the whole clip plays once without any cut; ONE slow camera path through keyframes (camera), moves of about 1.5-2 s, zoom between 1.08 and 1.25; no fast zoom, no blur, no shake, no flash; render at 24 fps",
-    "No motion interpolation. No tight zoom on small lettering. Faces stay out by the y of each keyframe",
-    "Loop seam: the person ends a step further back, so the last keyframe zooms in until the person is the same size as in the first frame",
-    "Tucked-in or short tops sit higher in the frame: override camera in review.json (raise y, zoom about 1.2) so the garment, not the trousers, fills the frame; last key = first key"
+    "Smooth edit: the whole clip plays once without any cut; one slow camera path through keyframes (camera), moves of about 1.5-2 s; no fast zoom, no blur, no shake, no flash, no motion interpolation; render at 24 fps",
+    "Tucked-in shirts sit higher in the frame: override camera in review.json (raise the view, y about 0.45) so the garment, not the trousers, fills the frame",
+    "Visible marks: clean the still (unsparkle_video.py also removes the 'AI' pill), the build cleans the clip, then look at the corner check image",
+    "Clip retries: at most one per product; if the same fault repeats, fix the template prompt instead of retrying",
+    "Independent QA agent until PASS, then build --push. Turn on the platform AI label when posting. Change this template only; never add variants"
   ],
   "beats": 29,
   "nameBeats": [
