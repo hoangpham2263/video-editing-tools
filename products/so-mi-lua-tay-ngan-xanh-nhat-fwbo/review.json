@@ -2,9 +2,61 @@
   "template": "clothing-review",
   "name": "Sơ mi lụa tay ngắn xanh nhạt",
   "setting": "casual",
-  "short": "light sky-blue short-sleeve silky shirt, buttoned and worn untucked",
+  "short": "light sky-blue short-sleeve silky shirt (sleeves end above the elbow, bare forearms, no cuffs), buttoned and worn untucked",
   "garment": "light sky-blue short-sleeve shirt in smooth silky fabric, point collar, plain white front buttons, no pockets, a small dark embroidered signature on the left chest, straight hem, buttoned up to the second button and worn untucked",
   "inner": "nothing underneath",
   "bottom": "beige straight-leg trousers",
-  "lock": "point collar, short sleeves, front buttons, light sky-blue fabric with the small dark embroidered signature on the left chest and no pockets, and untucked hem"
+  "lock": "point collar, short sleeves that end above the elbow with bare forearms and no cuffs, front buttons, light sky-blue fabric with the small dark embroidered signature on the left chest and no pockets, and untucked hem",
+  "beats": 26,
+  "camera": [
+    [
+      0,
+      1.04,
+      0.5,
+      0.5
+    ],
+    [
+      4,
+      1.06,
+      0.5,
+      0.48
+    ],
+    [
+      8.5,
+      1.06,
+      0.49,
+      0.48
+    ],
+    [
+      12,
+      1.03,
+      0.47,
+      0.49
+    ],
+    [
+      15.5,
+      1.03,
+      0.47,
+      0.49
+    ],
+    [
+      19,
+      1.03,
+      0.48,
+      0.49
+    ],
+    [
+      23,
+      1.06,
+      0.5,
+      0.48
+    ],
+    [
+      26,
+      1.04,
+      0.5,
+      0.5
+    ]
+  ],
+  "note": "Clip ends at 13 s: the source has hands pinching the hem at 13.2 s."
 }

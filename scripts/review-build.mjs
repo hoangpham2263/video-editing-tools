@@ -21,7 +21,8 @@ mkdirSync(out, {recursive: true});
 const from = path.join(src, 'main.mp4');
 if (!existsSync(from)) throw new Error(`missing ${from}`);
 const length = Number(execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=duration', '-of', 'csv=p=0', from]).toString().trim());
-const total = tpl.beats * (60 / tpl.bpm);
+const beats = item.beats ?? tpl.beats; // a product may stop early when the end of its clip is unusable
+const total = beats * (60 / tpl.bpm);
 if (total > length + 0.05) throw new Error(`video (${total}s) runs past the clip (${length}s)`);
 // undo the fixed visible mark the video model stamps (never crop or patch it), then real speed at the clip's own 24 fps
 const unmarked = path.join(out, 'unmarked.mp4');
@@ -33,7 +34,7 @@ const raw = path.join(out, 'beat_raw.wav');
 execFileSync(process.env.MUSIC_PYTHON || 'python3', ['scripts/extras/make_music_trend.py', String(seconds), raw, String(tpl.bpm)], {cwd: root, stdio: 'inherit'});
 execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', raw, '-t', String(seconds), '-af', `loudnorm=I=-16:TP=-1.5,afade=t=out:st=${seconds - 0.8}:d=0.8`, '-ar', '44100', path.join(pub, 'beat.wav')]);
 const props = path.join(out, 'props.json');
-writeFileSync(props, JSON.stringify({code, bpm: tpl.bpm, name: item.name, music: 'beat.wav', beats: tpl.beats, nameBeats: tpl.nameBeats, camera: item.camera ?? tpl.camera}, null, 2));
+writeFileSync(props, JSON.stringify({code, bpm: tpl.bpm, name: item.name, music: 'beat.wav', beats, nameBeats: tpl.nameBeats, camera: item.camera ?? tpl.camera}, null, 2));
 const mp4 = path.join(out, `${code}.mp4`);
 execFileSync('npx', ['remotion', 'render', 'src/clothing-review/index.ts', 'ClothingReview', mp4, `--props=${props}`, '--crf=18', '--log=error'], {cwd: path.join(root, 'remotion'), stdio: 'inherit'});
 execFileSync('ffmpeg', ['-v', 'error', '-y', '-ss', '1.0', '-i', mp4, '-frames:v', '1', path.join(out, `${code}_cover.png`)]);

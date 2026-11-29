@@ -31,7 +31,7 @@ Clip lệch mốc → ghi `from` trong `review.json`, không sửa template.
 
 ## Dựng mượt
 
-Clip gốc chạy **hết một lần, không cắt**. Chỉ có **một đường máy chậm** qua các mốc `camera` trong template (mỗi lần đổi cỡ cảnh 1,5–2 s, zoom 1,12–1,46). Không zoom nhanh, không nhoè giả, không rung, không chớp. 24 fps.
+Clip gốc chạy **hết một lần, không cắt**. Chỉ có **một đường máy chậm** qua các mốc `camera` trong template (mỗi lần đổi cỡ cảnh 1,5–2 s, zoom 1,06–1,18, **hai vai luôn trọn trong khung**). Không zoom nhanh, không nhoè giả, không rung, không chớp. 24 fps.
 
 ## Khoá (không được bỏ khỏi prompt)
 
@@ -61,3 +61,7 @@ Chỉ gỡ dấu **nhìn thấy** trên nội dung mình tạo; vẫn khai AI kh
 | Template + video mẫu | `templates/flow/clothing-review.json`, Video Studio "Clothing Review" | commit |
 
 `~/Downloads` không giữ gì: `review-take.mjs` chuyển file vào đúng chỗ.
+
+## Mẹo thao tác Flow
+
+Chip cài đặt, nút radio và ô "Bắt đầu": dùng `locator(...).dispatchEvent('click')` (bấm bằng chuột hay trượt). Mỗi lần chỉ tải 1 file rồi chạy `review-take.mjs` ngay (lệnh lấy file mới nhất).

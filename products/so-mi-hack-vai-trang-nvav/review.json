@@ -1,0 +1,66 @@
+{
+  "template": "clothing-review",
+  "name": "Sơ mi hack vai trắng",
+  "setting": "street",
+  "short": "crisp white relaxed long-sleeve shirt with a hidden button placket, tucked in",
+  "garment": "crisp white relaxed-fit long-sleeve shirt in smooth cotton, point collar, hidden button placket so no buttons show down the front, structured shoulders, no pockets, no print, no logo, wide buttoned cuffs, collar button open, tucked loosely into the trousers",
+  "inner": "a slim black belt",
+  "bottom": "black pleated wide-leg trousers",
+  "lock": "point collar, hidden button placket, plain white fabric without pockets or print, structured shoulders, and wide cuffs",
+  "camera": [
+    [
+      0,
+      1.06,
+      0.5,
+      0.47
+    ],
+    [
+      4,
+      1.1,
+      0.5,
+      0.45
+    ],
+    [
+      8.5,
+      1.16,
+      0.5,
+      0.43
+    ],
+    [
+      12,
+      1.18,
+      0.5,
+      0.43
+    ],
+    [
+      15.5,
+      1.18,
+      0.51,
+      0.43
+    ],
+    [
+      19,
+      1.18,
+      0.51,
+      0.43
+    ],
+    [
+      23,
+      1.18,
+      0.5,
+      0.43
+    ],
+    [
+      26.5,
+      1.18,
+      0.5,
+      0.43
+    ],
+    [
+      29,
+      1.18,
+      0.5,
+      0.43
+    ]
+  ]
+}
