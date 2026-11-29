@@ -1,0 +1,131 @@
+{
+  "slug": "clothing-review",
+  "name": "Clothing Review",
+  "mode": "flow",
+  "studioId": "707fab39-4991-4dd7-af2e-01c431d850dc",
+  "build": "node scripts/review-build.mjs <mã>",
+  "bpm": 120,
+  "useFor": "The one standard clothing review (AI model in a studio): one 15 s clip of a person moving naturally, cut on the beat, each angle once, loops back to the hook. One line of text, no price, with a beat.",
+  "seconds": 14.5,
+  "models": {
+    "image": "Nano Banana, 9:16, free",
+    "video": "Omni 1.2 Flash, frames to video, 9:16, 720p, 15 s, x1 (60 credits); start frame = the cleaned still (Flow rejects an end frame at 15 s, the prompt brings him back to the first pose); download 1080p"
+  },
+  "settings": {
+    "casual": "a photo studio with a seamless warm greige paper backdrop and matching floor, one large softbox from front left, a soft natural shadow, a slim wooden stool far behind and out of focus",
+    "office": "a photo studio with a soft mid-grey textured wall and light oak floor, window-like softbox from the left, a minimal black side table far behind and out of focus",
+    "street": "a photo studio with a muted olive-beige limewash backdrop and polished concrete floor, one large softbox from front right, a single dried plant far behind and out of focus",
+    "sport": "a photo studio with a cool stone-grey seamless backdrop and matching floor, two soft strip lights, a clean empty space behind"
+  },
+  "image": "Photorealistic vertical 9:16 studio fashion photograph of a slim Vietnamese man. The top edge of the frame cuts the head off at the chin: no face, only the neck and the bottom of the chin. CAMERA: straight on at chest height, 50mm look, subject centred, framed down to just below the knees with space around the arms. POSE: stands square to the camera, both hands relaxed in the trouser pockets, shoulders level. GARMENT (copy exactly from the attached product photo, invent nothing): {garment}. Worn with {inner} and {bottom}. SETTING: {setting}. Neutral white balance so the garment colour stays true. No text overlay.",
+  "video": {
+    "head": "Cinematography: vertical 9:16 fashion film, 50mm lens at chest height, smooth gimbal camera, the same framing as the first frame, the head always above the top edge of the frame. Subject: the man from the first frame, wearing the same {short}, {inner} and {bottom}. He moves like a real relaxed person, natural weight shifts, continuous unhurried motion, never frozen.",
+    "timeline": [
+      {
+        "t": "00:00-00:02",
+        "shot": "hook",
+        "action": "He takes one confident step toward the camera, hands in pockets, the garment swaying lightly."
+      },
+      {
+        "t": "00:02-00:05",
+        "shot": "turn, hem",
+        "action": "He turns smoothly to a three-quarter angle facing screen left and pauses."
+      },
+      {
+        "t": "00:05-00:08",
+        "shot": "chest (name on screen)",
+        "action": "He turns back to face the camera and holds calmly, hands in pockets, chest clearly visible."
+      },
+      {
+        "t": "00:08-00:11",
+        "shot": "cuff",
+        "action": "Still facing the camera, he takes one hand out and bends that forearm slightly in front of his waist, showing the sleeve end, without touching the garment."
+      },
+      {
+        "t": "00:11-00:13",
+        "shot": "open",
+        "action": "Both arms hang relaxed at his sides, well away from the garment, and he rolls his shoulders once."
+      },
+      {
+        "t": "00:13-00:15",
+        "shot": "loop",
+        "action": "He slides both hands into his trouser pockets without touching the garment and steps back into exactly the pose and position of the first frame."
+      }
+    ],
+    "lock": "Context: the same studio set and light as the first frame. Style: photorealistic, true colour, realistic fabric drape. The garment keeps exactly the same {lock} in every frame; hands never grab, pull or lift it; he never shows his back. One continuous shot, clean image without any text overlay."
+  },
+  "rules": [
+    "One clip per video; each angle appears exactly once, in clip order; if the clip is short, shorten the video, never repeat",
+    "Hook: the person moving naturally, real speed. Order: look first, then introduce. No empty ending: back to the opening pose, loops into the hook",
+    "Studio setting chosen from the product (settings.*): mid-tone backdrop, never white, so the garment stands out and the marks can be removed cleanly",
+    "Face: eyes never in frame. Hands never grab, pull or lift the garment; never show the back",
+    "One line of text: the garment name. No price, no guessing game, no end card, no voice. Keep the generated beat (120 BPM)",
+    "Visible marks: clean the still before video, run unsparkle_video on the clip (the build does it), then look at the corner check image before delivering",
+    "Independent QA agent until PASS. Turn on the platform AI label when posting. Change this template only; never add variants",
+    "Smooth edit: the whole clip plays once without any cut; ONE slow camera path through keyframes (camera), moves of about 1.5-2 s, zoom between 1.12 and 1.46; no fast zoom, no blur, no shake, no flash; render at 24 fps",
+    "No motion interpolation. No tight zoom on small lettering. Faces stay out by the y of each keyframe",
+    "Loop seam: the person ends a step further back, so the last keyframe zooms in until the person is the same size as in the first frame",
+    "Tucked-in or short tops sit higher in the frame: override camera in review.json (raise y, zoom about 1.2) so the garment, not the trousers, fills the frame; last key = first key"
+  ],
+  "beats": 29,
+  "nameBeats": [
+    14,
+    21
+  ],
+  "camera": [
+    [
+      0,
+      1.12,
+      0.5,
+      0.54
+    ],
+    [
+      4,
+      1.16,
+      0.5,
+      0.53
+    ],
+    [
+      8.5,
+      1.3,
+      0.49,
+      0.485
+    ],
+    [
+      12,
+      1.32,
+      0.5,
+      0.48
+    ],
+    [
+      15.5,
+      1.45,
+      0.59,
+      0.43
+    ],
+    [
+      19,
+      1.46,
+      0.59,
+      0.43
+    ],
+    [
+      23,
+      1.42,
+      0.56,
+      0.45
+    ],
+    [
+      26.5,
+      1.2,
+      0.5,
+      0.53
+    ],
+    [
+      29,
+      1.26,
+      0.5,
+      0.52
+    ]
+  ]
+}

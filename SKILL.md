@@ -82,9 +82,13 @@ Người dùng góp ý: sửa `cuts.txt`/`props.json`, chạy lại `build.sh <m
 3. `node scripts/motion-build.mjs <mã>` (kiểm → số sao → giọng → nhạc → render → ảnh bìa + ảnh QA).
 4. QA bằng agent độc lập tới PASS, rồi `node scripts/motion-build.mjs <mã> --reuse-voice --attach <ideaId>`.
 
+## Review quần áo (người mẫu AI) – 1 template duy nhất
+
+Đọc [references/clothing-review.md](references/clothing-review.md) (10 bước, cổng kiểm) trước khi làm. Template `templates/flow/clothing-review.json` (Video Studio: **Clothing Review**); prompt sinh bằng `node scripts/review-prompt.mjs <mã>`, dựng bằng `node scripts/review-build.mjs <mã>`. Muốn đổi kiểu: sửa chính template này, không tạo biến thể.
+
 ## Không làm
 
-- Không dựng video không có template, không dùng template Flow để dựng source, không tự bịa template không có video mẫu gốc.
+- Không dựng video không có template, không dùng template Flow để dựng source quay thật (riêng `clothing-review` dựng từ clip AI, xem mục trên), không tự bịa template không có video mẫu gốc.
 - Không ghi tên creator/nền tảng bên ngoài ở bất kỳ đâu (template, tiêu đề, ghi chú, commit).
 - Không thêm nhạc, giọng đọc, emoji, sticker nếu không được yêu cầu.
 - Không commit `work/`, video, clip cắt (đã gitignore).

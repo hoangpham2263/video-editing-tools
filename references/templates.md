@@ -45,10 +45,6 @@ Skill dùng template `edit` và `motion`. `node scripts/check.mjs --templates` l
 
 Chưa qua bước 6 thì template vẫn "Đang phát triển" và không coi là chuẩn.
 
-## Template Flow có dựng thêm bằng skill
+## Review quần áo
 
-`templates/flow/<slug>.json`: template mode `flow` (AI tạo clip trong Flow) kèm cách cắt theo beat bằng skill. Video Studio giữ cảnh + prompt; bản gốc của công thức là file này (`studioId`).
-
-| Template | Dùng cho | Dựng |
-|---|---|---|
-| `angle-turn-try-on` | áo có 1 ảnh sản phẩm rõ: người mẫu AI mặc, 3 góc, cắt theo beat, thẻ giá cuối | `node scripts/angle-build.mjs <mã>` (`products/<mã>/angle.json`) |
+Một template duy nhất `templates/flow/clothing-review.json`; quy trình và quy tắc prompt ở [clothing-review.md](clothing-review.md).

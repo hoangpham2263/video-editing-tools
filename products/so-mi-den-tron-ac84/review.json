@@ -1,0 +1,66 @@
+{
+  "template": "clothing-review",
+  "name": "Sơ mi đen trơn",
+  "setting": "office",
+  "short": "black slim-fit long-sleeve shirt, buttoned and tucked in",
+  "garment": "black slim-fit long-sleeve shirt with a soft silky twill sheen, point collar, plain front buttons, no pockets, no print, no logo, buttoned up to the second button and tucked in",
+  "inner": "a black leather belt",
+  "bottom": "charcoal grey slim trousers",
+  "lock": "point collar, front buttons, plain black fabric without pockets or print, and cuffs",
+  "camera": [
+    [
+      0,
+      1.2,
+      0.5,
+      0.45
+    ],
+    [
+      4,
+      1.22,
+      0.5,
+      0.45
+    ],
+    [
+      8.5,
+      1.3,
+      0.49,
+      0.44
+    ],
+    [
+      12,
+      1.32,
+      0.5,
+      0.48
+    ],
+    [
+      15.5,
+      1.45,
+      0.59,
+      0.43
+    ],
+    [
+      19,
+      1.46,
+      0.59,
+      0.43
+    ],
+    [
+      23,
+      1.42,
+      0.56,
+      0.45
+    ],
+    [
+      26.5,
+      1.22,
+      0.5,
+      0.46
+    ],
+    [
+      29,
+      1.2,
+      0.5,
+      0.45
+    ]
+  ]
+}
