@@ -1,0 +1,54 @@
+{
+  "template": "clothing-review",
+  "name": "Sơ mi lụa trơn đen",
+  "setting": "street",
+  "short": "black long-sleeve button-up silky shirt, worn untucked",
+  "garment": "long-sleeve button-up shirt with buttons all the way down the front, not a polo; plain solid black, smooth silky fabric with a soft sheen, point collar, small black buttons, no pockets, no print, no logo, buttoned cuffs, buttoned up to the second button and worn untucked with a straight hem",
+  "inner": "nothing underneath",
+  "bottom": "light stone-grey straight-leg trousers",
+  "lock": "point collar, black buttons all the way down, plain black silky fabric without pockets or print, long sleeves with buttoned cuffs, and untucked hem",
+  "camera": [
+    [
+      0,
+      1.05,
+      0.5,
+      0.52
+    ],
+    [
+      2,
+      1.05,
+      0.507,
+      0.52
+    ],
+    [
+      4,
+      1.06,
+      0.505,
+      0.525
+    ],
+    [
+      10,
+      1.03,
+      0.51,
+      0.525
+    ],
+    [
+      19,
+      1.04,
+      0.51,
+      0.525
+    ],
+    [
+      24,
+      1.07,
+      0.5,
+      0.525
+    ],
+    [
+      29,
+      1.05,
+      0.5,
+      0.52
+    ]
+  ]
+}

@@ -31,7 +31,7 @@ Clip lệch mốc → ghi `from` trong `review.json`, không sửa template.
 
 ## Dựng mượt
 
-Clip gốc chạy **hết một lần, không cắt**. Chỉ có **một đường máy chậm** qua các mốc `camera` trong template (mỗi lần đổi cỡ cảnh 1,5–2 s, zoom khoảng 1,03–1,12, **hai vai và tay áo luôn trọn trong khung**; mốc cuối = mốc đầu để lặp liền). Không zoom nhanh, không nhoè giả, không rung, không chớp. 24 fps.
+Clip gốc chạy **hết một lần, không cắt**. Chỉ có **một đường máy chậm** qua các mốc `camera` trong template (mỗi lần đổi cỡ cảnh 1,5–2 s, zoom khoảng 1,03–1,07 (1,03–1,05 lúc đưa cẳng tay ra, 8–11 s), **hai vai và tay áo luôn trọn trong khung**; mốc cuối = mốc đầu để lặp liền). Không zoom nhanh, không nhoè giả, không rung, không chớp. 24 fps.
 
 ## Khoá (không được bỏ khỏi prompt)
 
