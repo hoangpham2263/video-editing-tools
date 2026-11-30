@@ -58,6 +58,7 @@
     "One clip per video; each angle appears exactly once, in clip order; if the end of the clip is unusable, stop the video early (beats in review.json), never repeat",
     "Framing comes from the start still (prompt): chin to just below the knees, camera a little farther back (models ignore width percentages; a full-length far shot loses the head); check the wall beside both arms (>= ~8% each side, 10% better) on the still before spending video credits; stills are free, regenerate until it is right",
     "Both shoulders and sleeve ends stay fully in frame in every shot: camera zoom about 1.03-1.12, as long as both arms keep a margin in the output; show details by a gentle push, never by cropping the shoulders",
+    "Keep the face out by framing low: the view sits on the lower part of the still (y about 0.52-0.53), so the top edge is below the nose; the stills always show some of the face",
     "Hook: the person moving naturally, real speed. Order: look first, then introduce. Loop: the last camera key matches the first so it loops into the hook",
     "Studio setting chosen from the product (settings.*): mid-tone backdrop, never white",
     "Face: eyes never in frame (mouth or nose tip at the top edge is tolerated). Hands never grab, pull, pinch or lift the garment (the clip ends with arms hanging, not hands going into pockets); never show the back",
@@ -77,57 +78,57 @@
   "camera": [
     [
       0,
-      1.04,
+      1.05,
       0.5,
-      0.47
+      0.52
     ],
     [
       4,
       1.07,
       0.5,
-      0.46
+      0.525
     ],
     [
       8.5,
-      1.1,
+      1.09,
       0.5,
-      0.45
+      0.53
     ],
     [
       12,
-      1.1,
+      1.09,
       0.5,
-      0.45
+      0.53
     ],
     [
       15.5,
-      1.12,
+      1.1,
       0.5,
-      0.44
+      0.53
     ],
     [
       19,
-      1.12,
+      1.1,
       0.5,
-      0.44
+      0.53
     ],
     [
       23,
-      1.1,
+      1.09,
       0.5,
-      0.45
+      0.53
     ],
     [
       26.5,
       1.07,
       0.5,
-      0.46
+      0.525
     ],
     [
       29,
-      1.04,
+      1.05,
       0.5,
-      0.47
+      0.52
     ]
   ]
 }
