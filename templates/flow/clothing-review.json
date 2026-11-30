@@ -17,7 +17,7 @@
     "street": "a photo studio with a muted olive-beige limewash backdrop and polished concrete floor, one large softbox from front right, a single dried plant far behind and out of focus",
     "sport": "a photo studio with a cool stone-grey seamless backdrop and matching floor, two soft strip lights, a clean empty space behind"
   },
-  "image": "Photorealistic vertical 9:16 studio fashion photograph of a slim Vietnamese man. The top edge of the frame cuts the head off at the chin: no face, only the neck and the bottom of the chin. CAMERA: straight on at chest height, 50mm look, subject centred, framed from the chin down to just below the knees, the camera a little farther back so plain wall shows beside both arms. POSE: stands square to the camera, both hands relaxed in the trouser pockets, shoulders level. GARMENT (copy exactly from the attached product photo, invent nothing): {garment}. Worn with {inner} and {bottom}. SETTING: {setting}. No jewellery, no necklace, no watch. Neutral white balance so the garment colour stays true. No text overlay.",
+  "image": "Photorealistic vertical 9:16 studio fashion photograph of one slim Vietnamese man standing alone. FRAMING: the top edge of the photo is at his chin, the bottom edge just below his knees. The camera stands a few steps back, so both elbows are well inside the frame with plain wall about a hand's width beyond each elbow; nothing touches the left or right edge. CAMERA: straight on at chest height, 50mm look, sharp focus on the garment. POSE: stands square to the camera, both hands relaxed in the trouser pockets, shoulders level, arms slightly away from the body. GARMENT (copy exactly from the attached product photo, same type, colour, collar, buttons, pockets and fabric; invent nothing): {garment}. Worn with {inner} and {bottom}. No jewellery, no necklace, no watch, no bag, no tie, no other clothing layer. SETTING: {setting}. Even soft light, neutral white balance so the garment colour stays true. No text, no logo overlay.",
   "video": {
     "head": "Cinematography: vertical 9:16 fashion film, 50mm lens at chest height, smooth gimbal camera, the same framing as the first frame, the head always above the top edge of the frame. Subject: the man from the first frame, wearing the same {short}, {inner} and {bottom}. He moves like a real relaxed person, natural weight shifts, continuous unhurried motion, never frozen.",
     "timeline": [
@@ -130,5 +130,14 @@
       0.5,
       0.52
     ]
-  ]
+  ],
+  "review_fields": {
+    "name": "Vietnamese name shown on screen, short",
+    "garment": "start with the garment TYPE as a phrase the model cannot confuse (e.g. 'long-sleeve button-up shirt with buttons all the way down the front, not a polo'), then colour, fabric, collar, buttons, pockets, print, sleeve length, tucked or untucked; only what the product photo shows",
+    "short": "type + colour + how it is worn, 6-12 words",
+    "inner": "what is under/with it (belt, t-shirt) or 'nothing underneath'",
+    "bottom": "trousers colour and cut that suit the garment",
+    "lock": "the details that must not change (collar, buttons, pockets, print, sleeves, hem)",
+    "setting": "casual | office | street | sport"
+  }
 }
