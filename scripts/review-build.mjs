@@ -1,7 +1,7 @@
 // The one clothing review template: node scripts/review-build.mjs <mã>
 // templates/flow/clothing-review.json (cuts of the one clip) + products/<mã>/review.json (name, optional camera override) + work/<mã>/source/main.mp4
 // Music: generated royalty-free beat on the cut grid (scripts/extras/make_music_trend.py).
-// Visible marks: the still is cleaned before video (skill remove-watermark); the clip's fixed mark is undone here (unsparkle_video.py).
+// Visible marks: the still is cleaned before video and the clip here, both with scripts/unsparkle_video.py.
 import {execFileSync} from 'node:child_process';
 import {mkdirSync, readFileSync, writeFileSync, existsSync, statSync} from 'node:fs';
 import path from 'node:path';
