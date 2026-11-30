@@ -78,9 +78,10 @@ Prompt ảnh cố định trong template; ảnh đúng hay sai phụ thuộc và
 
 1. **Ảnh sản phẩm sạch:** cắt lấy đúng 1 áo 1 màu; bỏ người mẫu có cà vạt, đồng hồ, chữ shop nếu cắt được.
 2. **`garment` mở đầu bằng loại áo không thể nhầm:** "long-sleeve button-up shirt with buttons all the way down the front, not a polo" (áo dệt nổi hay ra polo nếu không ghi). Sau đó màu, chất, cổ, cúc, túi, hoạ tiết, tay dài/ngắn, sơ vin hay thả.
-3. **Chỉ tả cái thấy:** không thêm túi, logo, chữ không có trong ảnh. Chữ nhỏ trên áo: tả là "small dark embroidered signature", không ghi nguyên văn.
-4. **`inner`/`bottom` hợp đồ**, màu tương phản với áo để áo nổi (áo trắng → quần xám than/navy; áo xanh nhạt → quần be).
-5. **Khung trong prompt tả bằng vật cụ thể** ("khuỷu tay cách mép một bàn tay"), không dùng phần trăm; mặt được giấu ở bước dựng.
+3. **Phóng to ảnh sản phẩm trước khi tả** (màu cúc, chỉ, nhãn cổ): ảnh shop nhỏ dễ nhìn nhầm, prompt video sẽ kéo sai theo chữ.
+4. **Chỉ tả cái thấy:** không thêm túi, logo, chữ không có trong ảnh. Chữ nhỏ trên áo: tả là "small dark embroidered signature", không ghi nguyên văn.
+5. **`inner`/`bottom` hợp đồ**, màu tương phản với áo để áo nổi (áo trắng → quần xám than/navy; áo xanh nhạt → quần be).
+6. **Khung trong prompt tả bằng vật cụ thể** ("khuỷu tay cách mép một bàn tay"), không dùng phần trăm; mặt được giấu ở bước dựng.
 
 ### Kiểm ảnh đầu (một lần nhìn, đạt hết mới làm video)
 
