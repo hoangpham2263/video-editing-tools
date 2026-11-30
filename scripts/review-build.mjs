@@ -4,6 +4,7 @@
 // Visible marks: the still is cleaned before video and the clip here, both with scripts/unsparkle_video.py.
 import {execFileSync} from 'node:child_process';
 import {mkdirSync, readFileSync, writeFileSync, existsSync, statSync} from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -53,5 +54,8 @@ if (push) {
   const results = [mp4, path.join(out, `${code}_cover.png`)].filter((f) => !have.some((h) => h.kind === 'result' && h.name === path.basename(f) && Number(h.size) === statSync(f).size));
   if (results.length) hub('push', code, ...results);
   else console.log('= result already on the Hub');
+  // the app: put the video and cover on the Draft posts of the researched product (review.json "item")
+  if (item.item) execFileSync('pnpm', ['-s', 'motion', 'review', item.item, mp4, path.join(out, `${code}_cover.png`)], {cwd: process.env.HP_APP_DIR || path.join(os.homedir(), 'Startup/hoangpham-local/project'), stdio: 'inherit'});
+  else console.warn('review.json has no "item": the video is not attached to any post in the app');
 }
 console.log(mp4);

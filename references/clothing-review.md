@@ -4,7 +4,7 @@ Nguồn duy nhất: `templates/flow/clothing-review.json`. Prompt **không viế
 
 | # | Bước | Ai | Vào | Ra | Cổng (đạt mới đi tiếp) |
 |---|------|----|-----|----|------------------------|
-| 1 | Chọn sản phẩm, tạo mã | người + AI | link + 1 ảnh rõ, đúng 1 món | `node scripts/hub.mjs create "<tên>"` → **mã Hub** dùng cho mọi thư mục; ảnh → `work/<mã>/source/product.jpg` | ảnh nhiều màu → cắt lấy 1 áo 1 màu; chữ nhỏ trên áo → báo trước |
+| 1 | Chọn sản phẩm, tạo mã | người + AI | sản phẩm đã research trong app (Research Affiliate, có bài nháp) + 1 ảnh rõ, đúng 1 món | `node scripts/hub.mjs create "<tên>"` → **mã Hub** dùng cho mọi thư mục; ảnh → `work/<mã>/source/product.jpg` | ảnh nhiều màu → cắt lấy 1 áo 1 màu; chữ nhỏ trên áo → báo trước |
 | 2 | Điền `products/<mã>/review.json` | AI | ảnh, tên | name, setting, short, garment, inner, bottom, lock | chỉ tả cái thấy trong ảnh |
 | 3 | Chọn bối cảnh | AI | loại đồ | `setting`: casual / office / street / sport | studio, nền trung tính, không trắng |
 | 4 | Ảnh đầu (0 credit) | Flow Nano Banana | prompt `image` + product.jpg | tải 1K → `node scripts/review-take.mjs <mã> still` | đúng màu, cổ, túi, chữ; không mắt; không trang sức/đồng hồ; **khung cằm tới dưới gối, máy lùi xa một chút; tường hai bên tay ≥ ~8–10% bề ngang** (sai thì tạo lại, miễn phí) |
@@ -13,7 +13,7 @@ Nguồn duy nhất: `templates/flow/clothing-review.json`. Prompt **không viế
 | 7 | Dựng | `node scripts/review-build.mjs <mã>` | clip | mp4, `_qa.png`, `_corner.png` | build tự gỡ dấu cố định của clip |
 | 8 | Kiểm góc | AI | `_corner.png` | sạch | còn dấu → dừng, không giao |
 | 9 | QA | agent độc lập | video + ảnh sản phẩm | PASS / FAIL | FAIL → sửa `camera` (hoặc `beats` để dừng sớm) trong `review.json`, dựng lại |
-| 10 | Lưu | `node scripts/review-build.mjs <mã> --push` | sau khi PASS | Hub: nguồn + thành phẩm, trạng thái Đã edit | bản trùng tên + cỡ không up lại |
+| 10 | Lưu + gắn bài | `node scripts/review-build.mjs <mã> --push` | sau khi PASS | Hub (nguồn + thành phẩm) **và** app: video + bìa gắn vào bài nháp của sản phẩm (`review.json` → `item` = id sản phẩm trong app; lệnh app `pnpm motion review`) | bản trùng tên + cỡ không up lại; thiếu `item` → báo |
 | 11 | Đăng | người | video trên Hub | trạng thái Đã đăng | bật nhãn nội dung AI, kiểm chữ trên áo |
 
 ## Mốc giây của clip ↔ cảnh dựng
@@ -55,10 +55,11 @@ Chỉ gỡ dấu **nhìn thấy** trên nội dung mình tạo; vẫn khai AI kh
 
 | Cái gì | Ở đâu | Git |
 |---|---|---|
-| Thông tin áo, khung riêng (`camera`), dừng sớm (`beats`) | `products/<mã>/review.json` | commit |
+| Thông tin áo, id sản phẩm app (`item`), khung riêng (`camera`), dừng sớm (`beats`) | `products/<mã>/review.json` | commit |
 | Ảnh sản phẩm, ảnh đầu, clip | `work/<mã>/source/` (`product.jpg`, `studio/still_raw.png`, `studio/start.png`, `main.mp4`) | không (ignore) |
 | Thành phẩm | `work/<mã>/out/<mã>.mp4`, `_cover.png`, `_qa.png`, `_corner.png` | không |
 | Bản lưu chính thức | Hub `<mã>`: Source = product.jpg, start.png, main.mp4; Kết quả = mp4 + bìa | Drive |
+| Để đăng | App: bài nháp của sản phẩm (`/automation/workflows` → Approve), file ở `project/data/posts/<brand>/` | app DB |
 | Template + video mẫu | `templates/flow/clothing-review.json`, Video Studio "Clothing Review" | commit |
 
 `~/Downloads` không giữ gì: `review-take.mjs` chuyển file vào đúng chỗ.
