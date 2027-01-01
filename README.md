@@ -15,9 +15,9 @@ Skill Claude Code dựng video review sản phẩm TikTok Shop. Mỗi video theo
 ## Cài lần đầu
 
 ```bash
-git clone git@github.com:hoangpham2263/video-editing-tools.git ~/Workspace/video-editing-tools
-ln -s ~/Workspace/video-editing-tools ~/.claude/skills/video-editing-tools
-cd ~/Workspace/video-editing-tools/remotion && npm install
+git clone git@github.com:hoangpham2263/video-editing-tools.git ~/Workspace/video-editing
+ln -s ~/Workspace/video-editing ~/.claude/skills/video-editing
+cd ~/Workspace/video-editing/remotion && npm install
 ```
 
 Cần: Node 20+, ffmpeg, Python 3 (numpy, scipy nếu tạo nhạc; `pip install edge-tts` cho video motion).
@@ -40,7 +40,7 @@ work/<mã>/source|out                 file tạm (gitignore)
 ## Lệnh Hub
 
 ```bash
-H="node ~/Workspace/video-editing-tools/scripts/hub.mjs"
+H="node ~/Workspace/video-editing/scripts/hub.mjs"
 $H list
 $H pull <slug>                 # source về work/<slug>/source
 zsh scripts/build.sh <slug> --push   # dựng + up thành phẩm

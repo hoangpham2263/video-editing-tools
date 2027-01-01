@@ -1,5 +1,5 @@
 ---
-name: video-editing-tools
+name: video-editing
 description: Dựng video ngắn dọc 9:16 cho TikTok, Reels, Shorts (Remotion + ffmpeg) từ source quay thật, mỗi video theo 1 template có tên (trùng template trong Video Studio); lấy source và đẩy thành phẩm qua web Video Editing Tools (Google Drive). Dùng khi người dùng nói "dựng video", "làm video review", "edit video", "lấy source", "có source mới", "đẩy video lên", hoặc gửi file .MOV/.MP4. Cũng dựng video motion không cần quay (giọng AI, phụ đề từng từ) cho kênh cá nhân: "làm video tool AI", "video giới thiệu repo", "video TikTok cá nhân" từ ý tưởng ở Personal Socials.
 ---
 
